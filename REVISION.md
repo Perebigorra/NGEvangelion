@@ -62,8 +62,15 @@ Cambios aplicados al pasar las 61 diapositivas a la web. Sirve como lista de tar
 - Dilema del erizo: origen en Schopenhauer y título del episodio 4.
 - Tablas de Ángeles y Children.
 
-## 5. Sugerencias no aplicadas
+## 5. Segunda revisión (estructura narrativa)
+
+- **Nueva sección «La vida en Tokio-3» (ep. 2–16):** Misato como tutora y la huida de Shinji, la Operación Yashima y la primera sonrisa de Rei, la llegada de Asuka, el «bien hecho» de Gendo, el beso y la visita a la tumba de Yui, y Leliel. Sin estos momentos, las relaciones del final no tenían base.
+- **Presentaciones que faltaban:** Ritsuko (hija de Naoko, científica jefe y amante de Gendo), Fuyutsuki (profesor de Yui y subcomandante) y Kaji (antigua pareja de Misato).
+- **Serie o película:** el aviso de los dos finales pasa al principio del Desenlace. Cada bloque lleva una etiqueta (Película / Serie / Serie y película) y se añade una sección sobre los episodios 25 y 26.
+- **Cierre antes de los anexos:** la conclusión es el final del relato; los anexos son consulta.
+- **Rebuild:** la portada aclara que la web no cubre las películas *Rebuild of Evangelion* (2007–2021).
+- **Eva-00:** se mantiene sin asignar a Adán ni a Lilith; la obra no lo aclara y las fuentes complementarias se contradicen.
+
+## 6. Sugerencias no aplicadas
 
 - **Kaji y Misato** merecen una sección propia si quieres más peso emocional; ahora aparecen de forma secundaria.
-- **Episodios 25–26**: podrías añadir una sección con sus imágenes clave (el mundo alternativo escolar, la felicitación final).
-- **Rebuild of Evangelion**: conviene una línea que aclare que la web no cubre las películas *Rebuild* (2007–2021), para evitar confusiones.

@@ -394,3 +394,23 @@ tbody tr:hover { background: var(--surface); }
   .impact__frames { gap: 64px; }
   .impact__frame { grid-area: auto; opacity: 1; transform: none; }
 }
+
+/* ==========================================================================
+   AÑADIDOS: episodios de la serie y etiquetas de versión
+   ========================================================================== */
+.eps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); }
+.eps li { padding: 32px clamp(16px, 2vw, 28px) 36px 0; border-bottom: 1px solid var(--line); }
+.eps li:not(:nth-child(3n+1)) { padding-left: clamp(16px, 2vw, 28px); border-left: 1px solid var(--line); }
+.eps__n { display: block; font: 700 clamp(3rem, 6vw, 4.5rem)/.9 var(--f-display); color: transparent; -webkit-text-stroke: 1.5px var(--accent, var(--red)); margin-bottom: 16px; }
+.eps__n::before { content: "Ep. "; font-size: .35em; -webkit-text-stroke: 0; color: var(--text-3); font-family: var(--f-mono); vertical-align: top; }
+.eps h4 { font-size: 1.375rem; margin-bottom: 10px; }
+@media (max-width: 960px) { .eps { grid-template-columns: repeat(2, minmax(0, 1fr)); } .eps li:not(:nth-child(3n+1)) { padding-left: 0; border-left: 0; } .eps li:nth-child(even) { padding-left: clamp(16px, 2vw, 28px); border-left: 1px solid var(--line); } }
+@media (max-width: 600px) { .eps { grid-template-columns: 1fr; } .eps li:nth-child(even) { padding-left: 0; border-left: 0; } }
+
+.src { display: inline-block; padding: 2px 8px; margin-right: 8px; font: 400 .75rem var(--f-mono); text-transform: uppercase; vertical-align: middle; border: 1px solid currentColor; }
+.src--peli { color: var(--bg); background: var(--red); border-color: var(--red); }
+.src--serie { color: var(--bg); background: var(--lavender); border-color: var(--lavender); }
+.src--ambas { color: var(--bg); background: var(--text); border-color: var(--text); }
+
+/* Palabras largas (p. ej. «Complementación») en pantallas estrechas */
+@media (max-width: 600px) { h2, h3, h4 { hyphens: auto; overflow-wrap: break-word; } }
