@@ -108,6 +108,7 @@ em { color: var(--text); }
 
 @media (max-width: 1100px) {
   .hero .wrap { grid-template-columns: minmax(0, 1fr); }
+  .index-card { max-width: 360px; }
 }
 
 /* ---------- Capítulos ---------- */
