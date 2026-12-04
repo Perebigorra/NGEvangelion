@@ -15,6 +15,20 @@ REVISION.md     Correcciones y cambios respecto a las diapositivas
 
 HTML, CSS y JavaScript sin frameworks ni dependencias. Las fuentes (Oswald, Inter, Space Mono, Bodoni Moda) se cargan desde Google Fonts.
 
+## Sistema de color
+
+La paleta es la del archivo de Figma. El color tiene significado:
+
+| Color | Uso |
+|---|---|
+| Morado `#625084` | Estructura: portadas de capítulo, cierre, navegación activa, barra de progreso |
+| Rojo `#FF5947` | SEELE, Adán, Ángeles, Kaworu, impactos y Campo AT, Asuka, Kyoko y Eva-02 |
+| Lila `#B7A4FF` | Shinji y la familia Ikari: Yui, Gendo y Eva-01 |
+| Verde `#D0FA68` | NERV, GEHIRN, MAGI, Lilith, Rei y Eva-00 |
+| Crema y grises | Títulos, texto, notas, anexos |
+
+Para colorear un bloque, añade la clase `t-red`, `t-lav` o `t-lime`; sus etiquetas, cifras y numerales toman ese color.
+
 ## Imágenes
 
 La web tiene 12 huecos para capturas. Mientras falte un archivo, se ve un marcador con su nombre. Guarda cada imagen en `img/` con el nombre exacto (JPG, proporción 4:3, unos 1600 × 1200 px y menos de 300 KB). La 12 es panorámica (16:9).

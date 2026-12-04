@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,900&family=Inter:wght@400;600&family=Oswald:wght@700&family=Space+Mono&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=4">
+  <link rel="stylesheet" href="css/styles.css?v=5">
 </head>
 <body>
 
@@ -50,6 +50,11 @@
         <h2 class="hero__sub">Cronología del origen al final</h2>
         <p class="hero__meta">Neon Genesis Evangelion (1995–1996) + The End of Evangelion (1997)</p>
         <p class="hero__spoiler">Contiene spoilers de toda la serie y de la película. No incluye las películas <em>Rebuild of Evangelion</em> (2007–2021).</p>
+        <ul class="legend" aria-label="Código de color">
+          <li class="t-red">SEELE, Adán, Ángeles, impactos y Asuka</li>
+          <li class="t-lav">Shinji y la familia Ikari</li>
+          <li class="t-lime">NERV, Lilith y Rei</li>
+        </ul>
       </div>
       <ul class="hero__index" aria-label="Índice">
         <li><a href="#origen"><span>I</span>Origen</a></li>
@@ -67,7 +72,7 @@
      ===================================================================== -->
 <section id="origen" aria-labelledby="t-origen">
 
-  <div class="opener opener--lime" data-progress="pin">
+  <div class="opener" data-progress="pin">
     <div class="opener__sticky">
       <div class="opener__num" aria-hidden="true">I</div>
       <div class="wrap opener__content">
@@ -89,13 +94,13 @@
   </div>
 
   <div class="moons">
-    <div class="moon moon--white reveal-l">
+    <div class="moon moon--white t-red reveal-l">
       <div class="moon__orb" aria-hidden="true"></div>
       <p class="kicker">Luna Blanca · Poder</p>
       <h3>Adán</h3>
       <p>Semilla asignada a la Tierra. Porta el <strong>Fruto de la Vida</strong>: energía casi ilimitada e inmortalidad. Su descendencia son los Ángeles.</p>
     </div>
-    <div class="moon moon--black reveal-r">
+    <div class="moon moon--black t-lime reveal-r">
       <div class="moon__orb" aria-hidden="true"></div>
       <p class="kicker">Luna Negra · Conocimiento</p>
       <h3>Lilith</h3>
@@ -122,7 +127,7 @@
     </div>
   </div>
 
-  <div class="hseq" id="primer-impacto" data-progress="pin" style="--n:3">
+  <div class="hseq t-red" id="primer-impacto" data-progress="pin" style="--n:3">
     <div class="hseq__sticky">
       <div class="wrap hseq__head">
         <p class="kicker">Lilith llega a la Tierra</p>
@@ -147,7 +152,7 @@
     </div>
   </div>
 
-  <div class="sec" id="seele">
+  <div class="sec t-red" id="seele">
     <div class="wrap split">
       <div class="split__aside">
         <p class="kicker">SEELE / Información y control</p>
@@ -166,9 +171,9 @@
 <!-- =====================================================================
      II · OBJETIVOS — línea temporal
      ===================================================================== -->
-<section id="objetivos" aria-labelledby="t-objetivos" style="--accent:var(--lavender)">
+<section id="objetivos" aria-labelledby="t-objetivos">
 
-  <div class="opener opener--lavender" data-progress="pin">
+  <div class="opener" data-progress="pin">
     <div class="opener__sticky">
       <div class="opener__num" aria-hidden="true">II</div>
       <div class="wrap opener__content">
@@ -183,7 +188,7 @@
     <div class="tl__rail" aria-hidden="true"><span></span></div>
     <div class="wrap">
 
-      <article class="tl__item" id="segundo-impacto">
+      <article class="tl__item t-red" id="segundo-impacto">
         <div class="tl__mark"><span class="tl__year">2000</span></div>
         <div class="tl__body">
           <p class="kicker">13 de septiembre / Contacto con Adán</p>
@@ -226,7 +231,7 @@
         </div>
       </article>
 
-      <article class="tl__item" id="consecuencias">
+      <article class="tl__item t-red" id="consecuencias">
         <div class="tl__mark"><span class="tl__year">2000</span></div>
         <div class="tl__body">
           <p class="kicker">Misato / Consecuencias</p>
@@ -247,15 +252,15 @@
         </div>
       </article>
 
-      <article class="tl__item" id="angeles">
+      <article class="tl__item t-red" id="angeles">
         <div class="tl__mark"><span class="tl__year">Amenaza</span></div>
         <div class="tl__body">
           <p class="kicker">Adán contra Lilith</p>
           <h3 class="h-xl">Los Ángeles</h3>
           <p class="lead">Los Ángeles, descendientes de Adán, son la amenaza que SEELE espera tras el Segundo Impacto. Su llegada enfrenta a dos descendencias de semillas distintas.</p>
           <div class="pair stagger">
-            <div><p class="kicker">Descendencia de Lilith</p><h4>Especies</h4><p>Se adaptan a los ecosistemas y evolucionan. La humanidad, los <em>Lilin</em>, es en realidad el <strong>decimoctavo Ángel</strong>.</p></div>
-            <div><p class="kicker" style="color:var(--lime)">Descendencia de Adán</p><h4>Individuos únicos</h4><p>Gigantescos, con un núcleo y un Motor S² que les da energía propia.</p></div>
+            <div class="t-lime"><p class="kicker">Descendencia de Lilith</p><h4>Especies</h4><p>Se adaptan a los ecosistemas y evolucionan. La humanidad, los <em>Lilin</em>, es en realidad el <strong>decimoctavo Ángel</strong>.</p></div>
+            <div class="t-red"><p class="kicker">Descendencia de Adán</p><h4>Individuos únicos</h4><p>Gigantescos, con un núcleo y un Motor S² que les da energía propia.</p></div>
           </div>
           <figure class="shot shot--inline"><div class="shot__frame"><img src="img/02-lilith-terminal-dogma.jpg" alt="Lilith crucificada en Terminal Dogma" loading="lazy" decoding="async"><div class="shot__ph" aria-hidden="true"><span>Imagen 02</span><code>img/02-lilith-terminal-dogma.jpg</code></div></div><figcaption>Lilith en Terminal Dogma · ep. 15 y 24</figcaption></figure>
           <div class="block">
@@ -265,7 +270,7 @@
         </div>
       </article>
 
-      <article class="tl__item" id="proyecto-e">
+      <article class="tl__item t-lime" id="proyecto-e">
         <div class="tl__mark"><span class="tl__year">2001</span></div>
         <div class="tl__body">
           <p class="kicker">GEHIRN / Nacimiento del Proyecto E</p>
@@ -284,7 +289,7 @@
         </div>
       </article>
 
-      <article class="tl__item" id="yui">
+      <article class="tl__item t-lav" id="yui">
         <div class="tl__mark"><span class="tl__year">2004</span></div>
         <div class="tl__body">
           <p class="kicker">Experimento de contacto</p>
@@ -314,8 +319,8 @@
           <h3 class="h-xl">Los planes de SEELE y de Gendo</h3>
           <p class="lead">Ambos quieren la Complementación Humana, pero con fines opuestos, y ambos dependen de fuerzas que no controlan por completo.</p>
           <div class="pair stagger">
-            <div><p class="kicker" style="color:var(--lime)">SEELE</p><h4>Unión colectiva</h4><p>Reunir todas las almas humanas en un único ser. Según los Manuscritos, antes deben ser derrotados todos los Ángeles. El Eva-01, con la Lanza, será el recipiente del ritual.</p></div>
-            <div><p class="kicker" style="color:var(--red)">Gendo</p><h4>Reencontrar a Yui</h4><p>Aparenta servir al plan colectivo, pero quiere dirigirlo él: fusionar el embrión de Adán con Lilith a través de Rei y reunirse con Yui dentro del Eva-01.</p></div>
+            <div class="t-red"><p class="kicker">SEELE</p><h4>Unión colectiva</h4><p>Reunir todas las almas humanas en un único ser. Según los Manuscritos, antes deben ser derrotados todos los Ángeles. El Eva-01, con la Lanza, será el recipiente del ritual.</p></div>
+            <div class="t-lav"><p class="kicker">Gendo</p><h4>Reencontrar a Yui</h4><p>Aparenta servir al plan colectivo, pero quiere dirigirlo él: fusionar el embrión de Adán con Lilith a través de Rei y reunirse con Yui dentro del Eva-01.</p></div>
           </div>
           <div class="cols">
             <div class="block">
@@ -330,7 +335,7 @@
         </div>
       </article>
 
-      <article class="tl__item" id="asuka-kyoko">
+      <article class="tl__item t-red" id="asuka-kyoko">
         <div class="tl__mark"><span class="tl__year">Alemania</span></div>
         <div class="tl__body">
           <p class="kicker">Asuka / Unidad 02</p>
@@ -349,7 +354,7 @@
         </div>
       </article>
 
-      <article class="tl__item" id="rei">
+      <article class="tl__item t-lime" id="rei">
         <div class="tl__mark"><span class="tl__year">2010</span></div>
         <div class="tl__body">
           <p class="kicker">Rei Ayanami / Continuidad del alma</p>
@@ -368,7 +373,7 @@
         </div>
       </article>
 
-      <article class="tl__item" id="naoko">
+      <article class="tl__item t-lime" id="naoko">
         <div class="tl__mark"><span class="tl__year">2010</span></div>
         <div class="tl__body">
           <p class="kicker">Naoko / MAGI / Ruptura</p>
@@ -388,7 +393,7 @@
         </div>
       </article>
 
-      <article class="tl__item" id="eva-00">
+      <article class="tl__item t-lime" id="eva-00">
         <div class="tl__mark"><span class="tl__year">2015</span></div>
         <div class="tl__body">
           <p class="kicker">Rei II / Activación del Eva-00</p>
@@ -424,9 +429,9 @@
 <!-- =====================================================================
      III · CONFLICTO
      ===================================================================== -->
-<section id="conflicto" aria-labelledby="t-conflicto" style="--accent:var(--red)">
+<section id="conflicto" aria-labelledby="t-conflicto">
 
-  <div class="opener opener--red" data-progress="pin">
+  <div class="opener" data-progress="pin">
     <div class="opener__sticky">
       <div class="opener__num" aria-hidden="true">III</div>
       <div class="wrap opener__content">
@@ -437,14 +442,14 @@
     </div>
   </div>
 
-  <div class="statement statement--red" data-progress="pin">
+  <div class="statement t-lav" data-progress="pin">
     <div class="statement__sticky"><div class="wrap">
       <p class="statement__text">Desear cercanía.<br>Temer el rechazo.</p>
       <p class="statement__note">El dilema del erizo: la parábola de Schopenhauer que da título al episodio 4.</p>
     </div></div>
   </div>
 
-  <div class="sec" id="shinji">
+  <div class="sec t-lav" id="shinji">
     <div class="wrap split">
       <div class="split__aside">
         <p class="kicker">Inicio de la serie / Episodio 1</p>
@@ -470,12 +475,12 @@
         <figure class="shot "><div class="shot__frame"><img src="img/04-operacion-yashima.jpg" alt="Rei sonríe a Shinji tras la Operación Yashima" loading="lazy" decoding="async"><div class="shot__ph" aria-hidden="true"><span>Imagen 04</span><code>img/04-operacion-yashima.jpg</code></div></div><figcaption>Operación Yashima · ep. 6</figcaption></figure>
       </div>
       <ol class="eps stagger">
-        <li><span class="eps__n">2–4</span><h4>Misato acoge a Shinji</h4><p>Misato se convierte en su tutora y lo lleva a vivir con ella. Tras su segundo combate, Shinji huye de NERV; acaba volviendo, pero sin saber todavía por qué pilota.</p></li>
-        <li><span class="eps__n">5–6</span><h4>Operación Yashima</h4><p>Contra Ramiel, Rei protege a Shinji con su cuerpo. Él la saca de la cápsula llorando de alivio y le pide que sonría. Es la primera vez que Rei lo hace.</p></li>
-        <li><span class="eps__n">8–9</span><h4>Llega Asuka</h4><p>Segura, competitiva y brillante, se instala en casa de Misato con Shinji. Para vencer a Israfel tienen que sincronizar sus movimientos: convivencia forzada y rivalidad constante.</p></li>
-        <li><span class="eps__n">12</span><h4>«Bien hecho, Shinji»</h4><p>Tras detener a Sahaquiel, Gendo felicita a su hijo por primera vez. Esas dos palabras bastan para que Shinji siga pilotando: su motor es la aprobación de su padre.</p></li>
-        <li><span class="eps__n">15</span><h4>Mentiras y silencios</h4><p>Kaji y Misato retoman su relación. Shinji y Gendo visitan juntos la tumba de Yui y apenas hablan. Asuka besa a Shinji «por aburrimiento» y corre a enjuagarse la boca: ninguno sabe acercarse al otro.</p></li>
-        <li><span class="eps__n">16</span><h4>Leliel</h4><p>Atrapado en un Mar de Dirac, Shinji se enfrenta a sí mismo en un diálogo interior que anticipa los episodios 25 y 26. El Eva-01 se libera desgarrando al Ángel desde dentro. Ese día, la sincronización de Shinji supera a la de Asuka, y empieza el derrumbe de ella.</p></li>
+        <li class="t-lav"><span class="eps__n">2–4</span><h4>Misato acoge a Shinji</h4><p>Misato se convierte en su tutora y lo lleva a vivir con ella. Tras su segundo combate, Shinji huye de NERV; acaba volviendo, pero sin saber todavía por qué pilota.</p></li>
+        <li class="t-lime"><span class="eps__n">5–6</span><h4>Operación Yashima</h4><p>Contra Ramiel, Rei protege a Shinji con su cuerpo. Él la saca de la cápsula llorando de alivio y le pide que sonría. Es la primera vez que Rei lo hace.</p></li>
+        <li class="t-red"><span class="eps__n">8–9</span><h4>Llega Asuka</h4><p>Segura, competitiva y brillante, se instala en casa de Misato con Shinji. Para vencer a Israfel tienen que sincronizar sus movimientos: convivencia forzada y rivalidad constante.</p></li>
+        <li class="t-lav"><span class="eps__n">12</span><h4>«Bien hecho, Shinji»</h4><p>Tras detener a Sahaquiel, Gendo felicita a su hijo por primera vez. Esas dos palabras bastan para que Shinji siga pilotando: su motor es la aprobación de su padre.</p></li>
+        <li class="t-lav"><span class="eps__n">15</span><h4>Mentiras y silencios</h4><p>Kaji y Misato retoman su relación. Shinji y Gendo visitan juntos la tumba de Yui y apenas hablan. Asuka besa a Shinji «por aburrimiento» y corre a enjuagarse la boca: ninguno sabe acercarse al otro.</p></li>
+        <li class="t-lav"><span class="eps__n">16</span><h4>Leliel</h4><p>Atrapado en un Mar de Dirac, Shinji se enfrenta a sí mismo en un diálogo interior que anticipa los episodios 25 y 26. El Eva-01 se libera desgarrando al Ángel desde dentro. Ese día, la sincronización de Shinji supera a la de Asuka, y empieza el derrumbe de ella.</p></li>
       </ol>
     </div>
   </div>
@@ -488,8 +493,8 @@
         <p class="lead">Los Evas no son robots: son organismos biológicos con alma, cubiertos por una armadura que también funciona como sistema de contención.</p>
       </div>
       <div class="evas stagger">
-        <div class="eva" style="--c:var(--lavender)"><div class="eva__num">00</div><h4>Rei Ayanami</h4><p class="kicker">First Children</p><p>Prototipo. Su activación fue inestable y Gendo rescató a Rei quemándose las manos.</p></div>
-        <div class="eva" style="--c:var(--lime)"><div class="eva__num">01</div><h4>Shinji Ikari</h4><p class="kicker">Third Children</p><p>Alberga el alma de Yui, que se manifiesta cuando la unidad actúa por sí misma.</p></div>
+        <div class="eva" style="--c:var(--lime)"><div class="eva__num">00</div><h4>Rei Ayanami</h4><p class="kicker">First Children</p><p>Prototipo. Su activación fue inestable y Gendo rescató a Rei quemándose las manos.</p></div>
+        <div class="eva" style="--c:var(--lavender)"><div class="eva__num">01</div><h4>Shinji Ikari</h4><p class="kicker">Third Children</p><p>Alberga el alma de Yui, que se manifiesta cuando la unidad actúa por sí misma.</p></div>
         <div class="eva" style="--c:var(--red)"><div class="eva__num">02</div><h4>Asuka Langley Soryu</h4><p class="kicker">Second Children</p><p>Su compatibilidad depende de un vínculo materno que Asuka no comprende.</p></div>
       </div>
       <div class="cols stagger">
@@ -505,7 +510,7 @@
     </div>
   </div>
 
-  <div class="sec" id="eva-04">
+  <div class="sec t-lime" id="eva-04">
     <div class="wrap split">
       <div class="split__aside">
         <p class="kicker">Unidad 04 / Motor S² / Episodio 17</p>
@@ -526,7 +531,7 @@
     </div>
   </div>
 
-  <div class="sec" id="toji">
+  <div class="sec t-lime" id="toji">
     <div class="wrap">
       <div class="sec__head sec__head--shot reveal"><div>
         <p class="kicker">Toji Suzuhara / Dummy Plug / Episodio 18</p>
@@ -553,7 +558,7 @@
     </div>
   </div>
 
-  <div class="sec" id="zeruel">
+  <div class="sec t-lav" id="zeruel">
     <div class="wrap">
       <div class="sec__head sec__head--shot reveal"><div>
         <p class="kicker">Zeruel / Episodios 19–20</p>
@@ -588,13 +593,13 @@
       </div>
       <div class="triptych stagger">
         <div class="tri" style="--c:var(--red)"><div class="tri__who">Asuka</div><p class="kicker">Arael · ep. 22</p><p>El ataque mental la obliga a revivir el suicidio de su madre y destruye su capacidad de sincronizar.</p></div>
-        <div class="tri" style="--c:var(--lavender)"><div class="tri__who">Rei II</div><p class="kicker">Armisael · ep. 23</p><p>El contacto la confronta con su soledad. Se sacrifica y autodestruye el Eva-00 para proteger a Shinji.</p></div>
-        <div class="tri" style="--c:var(--lime)"><div class="tri__who">Shinji</div><p class="kicker">Tabris · ep. 24</p><p>Kaworu le ofrece aceptación. Tener que matarlo destruye el vínculo en el que había encontrado alivio.</p></div>
+        <div class="tri" style="--c:var(--lime)"><div class="tri__who">Rei II</div><p class="kicker">Armisael · ep. 23</p><p>El contacto la confronta con su soledad. Se sacrifica y autodestruye el Eva-00 para proteger a Shinji.</p></div>
+        <div class="tri" style="--c:var(--lavender)"><div class="tri__who">Shinji</div><p class="kicker">Tabris · ep. 24</p><p>Kaworu le ofrece aceptación. Tener que matarlo destruye el vínculo en el que había encontrado alivio.</p></div>
       </div>
     </div>
   </div>
 
-  <div class="sec" id="arael">
+  <div class="sec t-red" id="arael">
     <div class="wrap split">
       <div class="split__aside">
         <p class="kicker">Arael</p>
@@ -617,13 +622,13 @@
   </div>
 
   <div class="moons" id="armisael">
-    <div class="moon moon--black reveal-l" style="border-left:0">
+    <div class="moon moon--black t-lime reveal-l" style="border-left:0">
       <p class="kicker">Armisael</p>
       <h3 style="font-size:clamp(2.5rem,6vw,4.5rem)">Rei II se sacrifica</h3>
       <p>Armisael se fusiona con el Eva-00 y explora la mente de Rei. Por primera vez siente emociones que no sabe nombrar y llora sin entender por qué. Cuando el Ángel intenta invadir también el Eva-01, Rei autodestruye su unidad y muere con ella.</p>
       <p>Para Shinji es la pérdida de alguien que lo protegía, y la llegada de otro cuerpo no borra ese acto.</p>
     </div>
-    <div class="moon moon--white reveal-r" id="rei-iii">
+    <div class="moon moon--white t-lime reveal-r" id="rei-iii">
       <p class="kicker">Rei III / Los clones</p>
       <h3 style="font-size:clamp(2.5rem,6vw,4.5rem)">El reemplazo no restaura la relación</h3>
       <p>Un nuevo cuerpo recibe el alma de Lilith. Rei III no conserva el vínculo de Rei II: dice que probablemente sea «la tercera» y llora mientras intenta romper las gafas de Gendo que guardaba su predecesora.</p>
@@ -631,7 +636,7 @@
     </div>
   </div>
 
-  <div class="sec" id="kaworu">
+  <div class="sec t-red" id="kaworu">
     <div class="wrap">
       <div class="sec__head sec__head--shot reveal"><div>
         <p class="kicker">Tabris / Episodio 24</p>
@@ -641,8 +646,8 @@
         <figure class="shot "><div class="shot__frame"><img src="img/08-kaworu.jpg" alt="Shinji sostiene a Kaworu con la mano del Eva-01" loading="lazy" decoding="async"><div class="shot__ph" aria-hidden="true"><span>Imagen 08</span><code>img/08-kaworu.jpg</code></div></div><figcaption>Kaworu en la mano del Eva-01 · ep. 24</figcaption></figure>
       </div>
       <div class="pair stagger">
-        <div><p class="kicker" style="color:var(--lavender)">Recipiente de Lilith</p><h4>Rei III</h4><p>Terminará rechazando a Gendo.</p></div>
-        <div><p class="kicker" style="color:var(--lime)">Recipiente de Adán</p><h4>Kaworu</h4><p>Elegirá morir.</p></div>
+        <div class="t-lime"><p class="kicker">Recipiente de Lilith</p><h4>Rei III</h4><p>Terminará rechazando a Gendo.</p></div>
+        <div class="t-red"><p class="kicker">Recipiente de Adán</p><h4>Kaworu</h4><p>Elegirá morir.</p></div>
       </div>
       <div class="cols stagger">
         <div class="block">
@@ -664,9 +669,9 @@
 <!-- =====================================================================
      IV · DESENLACE
      ===================================================================== -->
-<section id="desenlace" aria-labelledby="t-desenlace" style="--accent:var(--red)">
+<section id="desenlace" aria-labelledby="t-desenlace">
 
-  <div class="opener opener--cream" data-progress="pin">
+  <div class="opener" data-progress="pin">
     <div class="opener__sticky">
       <div class="opener__num" aria-hidden="true">IV</div>
       <div class="wrap opener__content">
@@ -691,7 +696,7 @@
     </div>
   </div>
 
-  <div class="sec" id="asalto">
+  <div class="sec t-red" id="asalto">
     <div class="wrap split">
       <div class="split__aside">
         <p class="kicker"><span class="src src--peli">Película</span> SEELE / Ofensiva contra NERV</p>
@@ -708,7 +713,7 @@
     </div>
   </div>
 
-  <div class="hseq" id="asuka-final" data-progress="pin" style="--n:3;--accent:var(--red)">
+  <div class="hseq t-red" id="asuka-final" data-progress="pin" style="--n:3">
     <div class="hseq__sticky">
       <div class="wrap hseq__head">
         <p class="kicker"><span class="src src--peli">Película</span> Asuka / Eva-02</p>
@@ -732,7 +737,7 @@
     </div>
   </div>
 
-  <div class="sec" id="rei-elige">
+  <div class="sec t-lime" id="rei-elige">
     <div class="wrap">
       <div class="sec__head sec__head--shot reveal"><div>
         <p class="kicker"><span class="src src--peli">Película</span> Rei III / Elección propia</p>
@@ -754,7 +759,7 @@
     </div>
   </div>
 
-  <div class="impact" id="tercer-impacto" data-progress="pin">
+  <div class="impact t-red" id="tercer-impacto" data-progress="pin">
     <div class="impact__sticky">
       <div class="impact__ring" aria-hidden="true"></div>
       <div class="wrap impact__frames">
@@ -782,7 +787,7 @@
     </div>
   </div>
 
-  <div class="sec" id="ep-25-26">
+  <div class="sec t-lav" id="ep-25-26">
     <div class="wrap split">
       <div class="split__aside">
         <p class="kicker"><span class="src src--serie">Serie</span> Episodios 25 y 26</p>
@@ -799,10 +804,10 @@
     </div>
   </div>
 
-  <div class="sec" id="yo-otros" style="background:var(--lcl)">
+  <div class="sec t-lav" id="yo-otros" style="background:var(--lcl)">
     <div class="wrap split">
       <div class="split__aside">
-        <p class="kicker" style="color:var(--text);opacity:.7"><span class="src src--ambas">Serie y película</span> Yo / Los otros</p>
+        <p class="kicker"><span class="src src--ambas">Serie y película</span> Yo / Los otros</p>
         <h3 class="h-xl">Existir implica dolor</h3>
         <p class="lead">En la serie, los episodios 25 y 26 exploran el mundo interior de Shinji hasta que acepta su existencia y recibe la felicitación de todos. En la película, esa misma aceptación lo lleva a rechazar la Complementación.</p>
       </div>
@@ -834,7 +839,7 @@
         </div>
       </div>
 
-      <div id="kimochi-warui" class="reveal">
+      <div id="kimochi-warui" class="reveal t-red">
         <p class="kicker"><span class="src src--peli">Película</span> Última línea de la película</p>
         <p class="kw" lang="ja-Latn">Kimochi<span>warui</span></p>
         <div class="cols">
@@ -976,6 +981,6 @@
 
 <button class="top-btn" type="button" aria-label="Volver arriba">↑</button>
 
-<script src="js/main.js?v=4"></script>
+<script src="js/main.js?v=5"></script>
 </body>
 </html>

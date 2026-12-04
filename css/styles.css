@@ -442,3 +442,86 @@ tbody tr:hover { background: var(--surface); }
 .bigstat--stack p { max-width: 46ch; }
 /* En columnas fijas, la imagen no supera el 38 % del alto de pantalla para que el bloque quepa entero */
 .split__aside .shot { max-width: min(100%, calc(38vh * 4 / 3)); }
+
+/* ==========================================================================
+   SISTEMA DE COLOR CONSISTENTE
+   · Estructura (portadas, navegación, etiquetas): morado y neutros.
+   · Significado: rojo = SEELE / Adán / Ángeles / impactos / Asuka
+                  lila = Shinji y familia Ikari
+                  verde = NERV / Lilith / Rei
+   ========================================================================== */
+.t-red  { --accent: var(--red); }
+.t-lav  { --accent: var(--lavender); }
+.t-lime { --accent: var(--lime); }
+
+/* Etiquetas y acentos: neutros salvo que el bloque tenga tema */
+.kicker { color: var(--accent, var(--text-3)); }
+.steps li::before { color: var(--accent, var(--text)); }
+.hseq__step { -webkit-text-stroke-color: var(--accent, var(--text)); }
+.hseq__bar span { background: var(--accent, var(--text)); }
+.eps__n { -webkit-text-stroke-color: var(--accent, var(--text)); }
+.bigstat__num { color: var(--accent, var(--text)); }
+.shot__ph code { color: var(--accent, var(--text-2)); }
+.statement__text .w.on { color: var(--accent, var(--text)); }
+
+/* Estructura en morado */
+.progress__bar { background: var(--purple); }
+.nav__list a.is-active { background: var(--purple); color: var(--text); }
+.hero__eyebrow { border-left-color: var(--purple); }
+.hero__row { border-top-color: var(--purple); }
+.hero__meta { color: var(--text-2); }
+.hero__index a span { color: var(--text-3); }
+.hero__index a:hover { color: var(--text); }
+.tabs button[aria-selected="true"] { background: var(--purple); border-color: var(--purple); color: var(--text); }
+.top-btn:hover { border-color: var(--text); color: var(--text); }
+:focus-visible { outline-color: var(--text); }
+td:first-child { color: var(--text-3); }
+
+/* Portadas de capítulo y cierre: el mismo morado */
+.opener { --c: var(--purple); --ink: var(--text); }
+.opener__num { opacity: .14; }
+.closing { background: var(--purple); color: var(--text); }
+.closing .kicker { color: var(--text); opacity: .75; }
+.closing__title { color: var(--text); }
+.closing__title span { -webkit-text-stroke-color: var(--text); }
+.closing p { color: var(--text); }
+
+/* Leyenda de la portada */
+.legend { list-style: none; margin: 20px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: .875rem; color: var(--text-2); }
+.legend li { display: flex; align-items: center; gap: 8px; }
+.legend li::before { content: ""; width: 12px; height: 12px; background: var(--accent); flex-shrink: 0; }
+
+/* Lunas: la etiqueta lleva un cuadrado del color del bando (legible sobre crema y sobre negro) */
+.moon--white .kicker, .moon--black .kicker { color: inherit; opacity: .8; display: flex; align-items: center; gap: 10px; }
+.moon--white .kicker { color: #4a4950; opacity: 1; }
+.moon .kicker::before { content: ""; width: 12px; height: 12px; background: var(--accent, var(--text-3)); flex-shrink: 0; }
+.moon--black .moon__orb { box-shadow: 0 0 0 1px var(--line), 0 0 140px rgba(208, 250, 104, .18); }
+.moon--white .moon__orb { box-shadow: 0 0 120px rgba(255, 89, 71, .25); }
+
+/* Línea temporal: raíl neutro, cada hito con el color de su tema */
+.tl__rail span { background: var(--text-3); }
+.tl__year { color: var(--accent, var(--text)); }
+.tl__mark::after { border-color: var(--accent, var(--text)); }
+.tl__item.is-in .tl__mark::after { background: var(--accent, var(--text)); }
+
+/* Notas: neutras (se distinguen por su etiqueta) */
+.note, .note--source { border-left-color: var(--text-3); background: rgba(160, 160, 155, .06); }
+.note .note__label, .note--source .note__label { color: var(--text-3); }
+
+/* Etiquetas de versión: neutras para no chocar con los colores de bando */
+.src--peli { background: var(--text); border-color: var(--text); color: var(--bg); }
+.src--serie { background: transparent; border-color: var(--text-2); color: var(--text-2); }
+.src--ambas { background: var(--line); border-color: var(--line); color: var(--text); }
+
+/* Demo del Campo AT: tres pilotos con su color */
+.being polygon { stroke: var(--text); }
+.being:nth-child(1) .being__core { background: var(--lavender); }
+.being:nth-child(2) .being__core { background: var(--lime); }
+.being:nth-child(3) .being__core { background: var(--red); }
+.atdemo__btn { background: var(--red); color: var(--bg); }
+.atdemo__btn:hover { background: var(--text); color: var(--bg); }
+.atdemo.is-anti .atdemo__btn { background: var(--text); color: var(--bg); }
+
+/* Bloques sobre fondo LCL: etiqueta en crema para mantener el contraste */
+#yo-otros .kicker, .beach .kicker, .impact__frame .kicker { color: var(--text); opacity: .8; }
+#yo-otros .kicker .src, .beach .kicker .src { opacity: 1; }
