@@ -414,3 +414,31 @@ tbody tr:hover { background: var(--surface); }
 
 /* Palabras largas (p. ej. «Complementación») en pantallas estrechas */
 @media (max-width: 600px) { h2, h3, h4 { hyphens: auto; overflow-wrap: break-word; } }
+
+/* ==========================================================================
+   HUECOS DE IMAGEN
+   Si la imagen no existe, se muestra un marcador con el nombre del archivo.
+   ========================================================================== */
+.shot { margin: 32px 0 0; }
+.shot__frame { position: relative; aspect-ratio: 4 / 3; background: var(--surface); overflow: hidden; }
+.shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.shot__ph { position: absolute; inset: 0; display: none; flex-direction: column; justify-content: center; align-items: center; gap: 8px; border: 1px dashed var(--line); color: var(--text-3); text-align: center; padding: 16px; }
+.shot__ph span { font: 700 1.25rem var(--f-display); text-transform: uppercase; color: var(--text-2); }
+.shot__ph code { font: 400 .8125rem var(--f-mono); color: var(--accent, var(--lime)); }
+.shot.is-missing img { display: none; }
+.shot.is-missing .shot__ph { display: flex; }
+.shot figcaption { margin-top: 10px; font: 400 .8125rem var(--f-mono); color: var(--text-3); }
+.shot--inline { max-width: 640px; margin: 0 0 40px; }
+.shot--wide { margin-top: 48px; }
+.shot--wide .shot__frame { aspect-ratio: 16 / 9; }
+.sec__head--shot { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(32px, 5vw, 72px); align-items: end; }
+.sec__head--shot .shot { margin: 0; }
+@media (max-width: 860px) { .sec__head--shot { grid-template-columns: 1fr; } }
+.beach .shot__frame, #yo-otros .shot__frame, #ep-25-26 .shot__frame { background: rgba(0,0,0,.25); }
+
+/* Cifra apilada (89 km): la cifra encima y el texto debajo, con su ancho de lectura */
+.bigstat--stack { grid-template-columns: 1fr; gap: 16px; align-items: start; }
+.bigstat--stack .bigstat__num { font-size: clamp(4.5rem, 11vw, 9rem); }
+.bigstat--stack p { max-width: 46ch; }
+/* En columnas fijas, la imagen no supera el 38 % del alto de pantalla para que el bloque quepa entero */
+.split__aside .shot { max-width: min(100%, calc(38vh * 4 / 3)); }

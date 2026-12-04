@@ -164,6 +164,17 @@
   });
 
   // ---------------------------------------------------------------------
+  // 6b. Huecos de imagen: marcador visible mientras falte el archivo
+  // ---------------------------------------------------------------------
+  $$(".shot img").forEach((img) => {
+    const fig = img.closest(".shot");
+    const miss = () => fig.classList.add("is-missing");
+    if (img.complete && img.naturalWidth === 0) miss();
+    img.addEventListener("error", miss);
+    img.addEventListener("load", () => fig.classList.remove("is-missing"));
+  });
+
+  // ---------------------------------------------------------------------
   // 7. Anexos: pestañas y buscador del glosario
   // ---------------------------------------------------------------------
   const tabs = $$('.tabs [role="tab"]');
