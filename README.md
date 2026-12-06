@@ -31,7 +31,7 @@ Para colorear un bloque, añade la clase `t-red`, `t-lav` o `t-lime`; sus etique
 
 ## Imágenes
 
-La web tiene 13 huecos para capturas. Mientras falte un archivo, se ve un marcador con su nombre. Guarda cada imagen en `img/` con el nombre exacto (JPG, proporción 4:3, unos 1600 × 1200 px y menos de 300 KB). La 12 es panorámica (16:9).
+La web tiene 12 huecos para capturas. Mientras falte un archivo, se ve un marcador con su nombre. Guarda cada imagen en `img/` con el nombre exacto (JPG, proporción 4:3, unos 1600 × 1200 px y menos de 300 KB). La 12 es panorámica (16:9).
 
 | Archivo | Momento | Dónde aparece |
 |---|---|---|
@@ -41,7 +41,6 @@ La web tiene 13 huecos para capturas. Mientras falte un archivo, se ve un marcad
 | `03b-shamshel.jpg` | El Eva-01 contra Shamshel (ep. 3) | III · La vida en Tokio-3 |
 | `04-operacion-yashima.jpg` | Shinji y Rei antes de la Operación Yashima (ep. 6) · **panorámica** | III · La vida en Tokio-3 |
 | `05-dummy-plug.jpg` | El Eva-01 destroza el Eva-03 (ep. 18) | III · El Dummy Plug |
-| `06-zeruel.jpg` | **Pendiente.** El Eva-01 en berserk frente a Zeruel (ep. 19) | III · El Eva-01 despierta |
 | `07-lanza-arael.jpg` | El Eva-00 lanza la Lanza de Longinus (ep. 22) | III · Arael |
 | `08-kaworu.jpg` | Kaworu Nagisa (ep. 24) | III · Kaworu |
 | `09-misato-ascensor.jpg` | La despedida de Misato en el ascensor (EoE) | IV · El asalto a NERV |
