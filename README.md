@@ -31,19 +31,20 @@ Para colorear un bloque, añade la clase `t-red`, `t-lav` o `t-lime`; sus etique
 
 ## Imágenes
 
-La web tiene 12 huecos para capturas. Mientras falte un archivo, se ve un marcador con su nombre. Guarda cada imagen en `img/` con el nombre exacto (JPG, proporción 4:3, unos 1600 × 1200 px y menos de 300 KB). La 12 es panorámica (16:9).
+La web tiene 13 huecos para capturas. Mientras falte un archivo, se ve un marcador con su nombre. Guarda cada imagen en `img/` con el nombre exacto (JPG, proporción 4:3, unos 1600 × 1200 px y menos de 300 KB). La 12 es panorámica (16:9).
 
 | Archivo | Momento | Dónde aparece |
 |---|---|---|
 | `01-segundo-impacto.jpg` | El Segundo Impacto visto desde la órbita | II · Segundo Impacto |
 | `02-lilith-terminal-dogma.jpg` | Misato y Kaji ante Lilith (ep. 15) | II · Los Ángeles |
 | `03-primer-combate.jpg` | El Eva-01 contra Sachiel (ep. 1–2) | III · Shinji |
-| `04-operacion-yashima.jpg` | Shinji y Rei antes de la Operación Yashima (ep. 6) | III · La vida en Tokio-3 |
+| `03b-shamshel.jpg` | El Eva-01 contra Shamshel (ep. 3) | III · La vida en Tokio-3 |
+| `04-operacion-yashima.jpg` | Shinji y Rei antes de la Operación Yashima (ep. 6) · **panorámica** | III · La vida en Tokio-3 |
 | `05-dummy-plug.jpg` | El Eva-01 destroza el Eva-03 (ep. 18) | III · El Dummy Plug |
-| `06-zeruel.jpg` | Zeruel llega a Tokio-3 (ep. 19) | III · El Eva-01 despierta |
+| `06-zeruel.jpg` | **Pendiente.** El Eva-01 en berserk frente a Zeruel (ep. 19) | III · El Eva-01 despierta |
 | `07-lanza-arael.jpg` | El Eva-00 lanza la Lanza de Longinus (ep. 22) | III · Arael |
 | `08-kaworu.jpg` | Kaworu Nagisa (ep. 24) | III · Kaworu |
-| `09-misato-rescate.jpg` | Misato rescata a Shinji durante el asalto (EoE) | IV · El asalto a NERV |
+| `09-misato-ascensor.jpg` | La despedida de Misato en el ascensor (EoE) | IV · El asalto a NERV |
 | `10-rei-lilith.jpg` | Rei/Lilith en el Tercer Impacto (EoE) | IV · Rei elige a Shinji |
 | `11-felicidades.jpg` | La felicitación final (ep. 26) | IV · Episodios 25 y 26 |
 | `12-playa.jpg` | La playa, con los restos de Lilith (EoE) · **16:9** | IV · La playa |

@@ -536,3 +536,8 @@ td:first-child { color: var(--text-3); }
 /* Enlaces neutros (el lila está reservado a Shinji) */
 a { color: var(--text); text-decoration-color: var(--text-3); text-underline-offset: 3px; }
 a:hover { text-decoration-color: var(--text); }
+
+/* Panorámica (Yashima): todo el ancho disponible, sin recortes */
+.shot--pano { max-width: 900px; margin: 0 0 48px; }
+.shot img { object-fit: contain; }
+.nowrap { white-space: nowrap; }
