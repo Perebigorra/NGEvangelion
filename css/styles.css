@@ -525,3 +525,14 @@ td:first-child { color: var(--text-3); }
 /* Bloques sobre fondo LCL: etiqueta en crema para mantener el contraste */
 #yo-otros .kicker, .beach .kicker, .impact__frame .kicker { color: var(--text); opacity: .8; }
 #yo-otros .kicker .src, .beach .kicker .src { opacity: 1; }
+
+/* Con la imagen cargada, el marco adopta su proporción real (sin recortes) */
+.shot:not(.is-missing) .shot__frame { aspect-ratio: auto; background: none; }
+.shot:not(.is-missing) img { position: static; height: auto; }
+.shot--wide:not(.is-missing) { max-width: 960px; }
+
+/* Hitos sin año: etiqueta más pequeña para no invadir el rombo */
+.tl__year--word { font-size: 1.125rem; line-height: 1.2; }
+/* Enlaces neutros (el lila está reservado a Shinji) */
+a { color: var(--text); text-decoration-color: var(--text-3); text-underline-offset: 3px; }
+a:hover { text-decoration-color: var(--text); }
