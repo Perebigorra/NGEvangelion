@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,900&family=Inter:wght@400;600&family=Oswald:wght@700&family=Space+Mono&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=8">
+  <link rel="stylesheet" href="css/styles.css?v=9">
 </head>
 <body>
 
@@ -23,6 +23,7 @@
     <a class="nav__brand mono" href="#inicio">NERV / Archivo</a>
     <button class="nav__toggle mono" type="button" aria-expanded="false" aria-controls="nav-list">Menú</button>
     <ul class="nav__list mono" id="nav-list">
+      <li><a href="#personajes">Personajes</a></li>
       <li><a href="#origen">I Origen</a></li>
       <li><a href="#objetivos">II Objetivos</a></li>
       <li><a href="#conflicto">III Conflicto</a></li>
@@ -31,6 +32,9 @@
     </ul>
   </div>
 </nav>
+
+<aside class="toc mono" aria-label="Secciones del capítulo"><ol class="toc__list"></ol></aside>
+<div class="tip" id="tip" role="tooltip" hidden></div>
 
 <main>
 
@@ -67,6 +71,47 @@
   <span class="hero__scroll mono" aria-hidden="true">Scroll</span>
 </header>
 
+<!-- ======================= PERSONAJES ======================= -->
+<section class="sec cast" id="personajes" aria-labelledby="t-personajes">
+  <div class="wrap">
+    <div class="sec__head reveal">
+      <p class="kicker">Antes de empezar</p>
+      <h2 class="h-xl" id="t-personajes">Quién es quién</h2>
+      <p class="lead">Los personajes principales, agrupados por bando con el mismo código de color que verás en toda la web.</p>
+    </div>
+    <div class="cast__cols stagger">
+      <div class="cast__col t-red">
+        <h3 class="cast__group">SEELE, Adán y Asuka</h3>
+        <dl>
+          <div><dt>Keel Lorenz</dt><dd>Líder de SEELE. Quiere la Complementación a su manera.</dd></div>
+          <div><dt>Asuka Langley Soryu</dt><dd>Piloto del Eva-02. Brillante y orgullosa; necesita demostrar que vale.</dd></div>
+          <div><dt>Kyoko Zeppelin Soryu</dt><dd>Madre de Asuka. Parte de su alma vive en el Eva-02.</dd></div>
+          <div><dt>Kaworu Nagisa</dt><dd>El último Ángel, con forma humana. Lleva dentro el alma de Adán.</dd></div>
+        </dl>
+      </div>
+      <div class="cast__col t-lav">
+        <h3 class="cast__group">Familia Ikari</h3>
+        <dl>
+          <div><dt>Shinji Ikari</dt><dd>Piloto del Eva-01, 14 años. Quiere que lo quieran y teme salir herido.</dd></div>
+          <div><dt>Gendo Ikari</dt><dd>Su padre y comandante de NERV. Todo lo que hace es para recuperar a Yui.</dd></div>
+          <div><dt>Yui Ikari</dt><dd>Madre de Shinji. Desapareció dentro del Eva-01 cuando él tenía tres años.</dd></div>
+        </dl>
+      </div>
+      <div class="cast__col t-lime">
+        <h3 class="cast__group">NERV, Lilith y Rei</h3>
+        <dl>
+          <div><dt>Rei Ayanami</dt><dd>Piloto del Eva-00. Callada y obediente; es un clon con el alma de Lilith.</dd></div>
+          <div><dt>Misato Katsuragi</dt><dd>Jefa de operaciones y tutora de Shinji. Sobrevivió al Segundo Impacto.</dd></div>
+          <div><dt>Ritsuko Akagi</dt><dd>Científica jefe de NERV, hija de Naoko y amante de Gendo.</dd></div>
+          <div><dt>Kozo Fuyutsuki</dt><dd>Subcomandante. Fue profesor de Yui.</dd></div>
+          <div><dt>Ryoji Kaji</dt><dd>Agente triple y antigua pareja de Misato.</dd></div>
+          <div><dt>Toji Suzuhara</dt><dd>Compañero de clase de Shinji. Acaba pilotando el Eva-03.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- =====================================================================
      I · EL ORIGEN
      ===================================================================== -->
@@ -78,17 +123,17 @@
       <div class="wrap opener__content">
         <p class="opener__label">Capítulo I · Antes de la humanidad</p>
         <h2 class="opener__title" id="t-origen">El origen</h2>
-        <p class="opener__desc">Semillas de la Vida, el «Primer Impacto», los Manuscritos del Mar Muerto y SEELE.</p>
+        <p class="opener__desc">Para entender Evangelion hay que empezar mucho antes de Shinji: con dos «semillas» que llegaron a la Tierra hace millones de años.</p>
       </div>
     </div>
   </div>
 
-  <div class="sec" id="semillas">
+  <div class="sec" id="semillas" data-toc="Semillas">
     <div class="wrap">
       <div class="reveal">
         <p class="kicker">Raza Ancestral / Siete Semillas</p>
         <h3 class="h-xl">El origen de la vida</h3>
-        <p class="lead" style="margin-top:20px">Una Raza Ancestral creó siete Semillas de la Vida y las envió a distintos planetas, cada una dentro de una Luna. Adán y Lilith son dos de ellas, y de cada una procede una forma de vida distinta.</p>
+        <p class="lead" style="margin-top:20px">Según el trasfondo de la serie, una raza muy antigua sembró vida por el universo. Envió siete Semillas de la Vida a distintos planetas, cada una dentro de una especie de Luna. Dos de ellas acabaron en la Tierra: Adán y Lilith.</p>
       </div>
     </div>
   </div>
@@ -98,13 +143,13 @@
       <div class="moon__orb" aria-hidden="true"></div>
       <p class="kicker">Luna Blanca · Poder</p>
       <h3>Adán</h3>
-      <p>Semilla asignada a la Tierra. Porta el <strong>Fruto de la Vida</strong>: energía casi ilimitada e inmortalidad. Su descendencia son los Ángeles.</p>
+      <p>La semilla a la que le tocaba la Tierra. Lleva el <strong>Fruto de la Vida</strong>: energía casi ilimitada e inmortalidad. De él descienden los Ángeles.</p>
     </div>
     <div class="moon moon--black t-lime reveal-r">
       <div class="moon__orb" aria-hidden="true"></div>
       <p class="kicker">Luna Negra · Conocimiento</p>
       <h3>Lilith</h3>
-      <p>Llega a un planeta que ya estaba ocupado por Adán. Porta el <strong>Fruto del Conocimiento</strong>: inteligencia y capacidad de adaptación. Su descendencia es la vida terrestre, incluida la humanidad (los <em>Lilin</em>).</p>
+      <p>Llegó a un planeta que no era el suyo. Lleva el <strong>Fruto del Conocimiento</strong>: inteligencia y capacidad de adaptarse. De ella desciende toda la vida terrestre, nosotros incluidos (los <em>Lilin</em>).</p>
     </div>
   </div>
 
@@ -113,21 +158,21 @@
       <div class="cols stagger">
         <div class="block">
           <h4 class="h-m">Lunas y Manuscritos</h4>
-          <p>Cada semilla viajaba dentro de una Luna o contenedor: Adán en la Luna Blanca y Lilith en la Luna Negra. Con ellas llegaron unos registros que, tras ser hallados cerca del mar Muerto, se conocen como <strong>Manuscritos Secretos del Mar Muerto</strong>. Contienen profecías sobre las semillas, su origen y su descendencia.</p>
+          <p>Cada semilla viajaba en su propia Luna: Adán en la Blanca y Lilith en la Negra. Con ellas llegaron unos textos que, como se hallaron cerca del mar Muerto, se conocen como <strong>Manuscritos Secretos del Mar Muerto</strong>. Cuentan de dónde vienen las semillas y qué pasará con sus descendientes.</p>
         </div>
         <div class="block">
           <h4 class="h-m">La Lanza de Longinus</h4>
-          <p>Cada semilla disponía también de una Lanza de Longinus, el mecanismo capaz de detenerla y dejarla inactiva. Es la única herramienta que puede someter a estos seres, y por eso será clave en toda la historia.</p>
+          <p>Cada semilla traía también una Lanza de Longinus, el «interruptor» capaz de detenerla y dejarla dormida. Es lo único que puede con estos seres, y por eso todo el mundo la querrá tener.</p>
         </div>
       </div>
       <aside class="note note--source reveal">
         <span class="note__label">Fuente</span>
-        La Raza Ancestral, las siete semillas y los dos «frutos» no aparecen explicados en la serie. Proceden de material complementario, sobre todo de la <em>Classified Information</em> incluida en el videojuego <em>Neon Genesis Evangelion 2</em> (2003). La serie solo los insinúa.
+        La Raza Ancestral, las siete semillas y los dos «frutos» no se explican en la serie. Vienen de material complementario, sobre todo de la <em>Classified Information</em> del videojuego <em>Neon Genesis Evangelion 2</em> (2003). La serie solo lo deja intuir.
       </aside>
     </div>
   </div>
 
-  <div class="hseq t-red" id="primer-impacto" data-progress="pin" style="--n:3">
+  <div class="hseq t-red" id="primer-impacto" data-progress="pin" data-toc="Primer Impacto" style="--n:3">
     <div class="hseq__sticky">
       <div class="wrap hseq__head">
         <p class="kicker">Lilith llega a la Tierra</p>
@@ -136,40 +181,40 @@
       <div class="hseq__track">
         <div class="hseq__panel"><div class="wrap">
           <div class="hseq__step" aria-hidden="true">1</div>
-          <div><h3>Impacto</h3><p>Por un motivo desconocido, la Luna Negra de Lilith se desvía de su trayectoria y cae en la Tierra, un planeta destinado a Adán. El choque provoca un gran cataclismo.</p></div>
+          <div><h3>Impacto</h3><p>Por algún motivo que nadie explica, la Luna Negra se desvía y choca contra la Tierra, que ya tenía dueño: Adán. El golpe provoca un cataclismo enorme.</p></div>
         </div></div>
         <div class="hseq__panel"><div class="wrap">
           <div class="hseq__step" aria-hidden="true">2</div>
-          <div><h3>Conflicto</h3><p>Dos semillas en un mismo planeta rompen la norma de la Raza Ancestral: una debe quedar inactiva. La lanza de Lilith se ha destruido en la caída, así que solo funciona la de Adán, y es él quien queda en estado latente.</p></div>
+          <div><h3>Conflicto</h3><p>Dos semillas en el mismo planeta rompen las normas: una tiene que quedarse dormida. La lanza de Lilith se ha roto en el choque, así que la única que funciona es la de Adán. Y es Adán quien se apaga.</p></div>
         </div></div>
         <div class="hseq__panel"><div class="wrap">
           <div class="hseq__step" aria-hidden="true">3</div>
-          <div><h3>Nueva vida</h3><p>Lilith queda como única semilla activa y empieza a poblar la Tierra. Millones de años después, toda la vida conocida, humanidad incluida, desciende de ella y no de la semilla asignada al planeta.</p>
-          <p style="color:var(--text-3);font-size:.9688rem">El nombre «Primer Impacto» es una reconstrucción posterior, por analogía con el Segundo y el Tercero.</p></div>
+          <div><h3>Nueva vida</h3><p>Con Adán dormido, Lilith puebla la Tierra. Millones de años después, todo lo que vive aquí, humanos incluidos, desciende de ella y no de la semilla que debía ocupar el planeta.</p>
+          <p style="color:var(--text-3);font-size:.9688rem">El nombre «Primer Impacto» se puso a posteriori, por analogía con el Segundo y el Tercero.</p></div>
         </div></div>
       </div>
       <div class="hseq__bar" aria-hidden="true"><span></span></div>
     </div>
   </div>
 
-  <div class="sec t-red" id="seele">
+  <div class="sec t-red" id="seele" data-toc="SEELE">
     <div class="wrap split">
       <div class="split__aside">
         <p class="kicker">SEELE / Información y control</p>
         <h3 class="h-xl">La profecía de los Manuscritos</h3>
-        <p class="lead">SEELE, una organización secreta con enorme influencia política, encuentra los Manuscritos. Gracias a ellos conoce las semillas, los Ángeles y la Complementación.</p>
+        <p class="lead">Una organización secreta, SEELE, encuentra los Manuscritos. Gracias a ellos sabe lo que nadie más sabe: que existen las semillas, que vendrán los Ángeles y que la humanidad puede «completarse».</p>
       </div>
       <ol class="points">
-        <li class="reveal"><h4>Los Manuscritos</h4><p>Revelan la existencia de las Semillas de la Vida, anticipan la llegada de los Ángeles y describen la Complementación.</p></li>
-        <li class="reveal"><h4>Las dos semillas</h4><p>SEELE localiza a Adán en la Antártida y a Lilith dentro de la Luna Negra, enterrada bajo Hakone (Japón).</p></li>
-        <li class="reveal"><h4>El plan</h4><p>Dirigida por Keel Lorenz, SEELE actúa desde las sombras. Su objetivo es acercar a la humanidad al poder de las semillas mediante la Complementación Humana y superar la existencia individual.</p></li>
+        <li class="reveal"><h4>Los Manuscritos</h4><p>Hablan de las semillas, anuncian la llegada de los Ángeles y describen la Complementación, un plan para fundir a toda la humanidad en un solo ser.</p></li>
+        <li class="reveal"><h4>Las dos semillas</h4><p>Con esa información, SEELE localiza a Adán en la Antártida y a Lilith dentro de la Luna Negra, enterrada bajo Hakone, en Japón.</p></li>
+        <li class="reveal"><h4>El plan</h4><p>Dirigida por Keel Lorenz, SEELE mueve hilos políticos desde la sombra. Su meta es superar los límites del individuo y acercar a la humanidad al poder de las semillas.</p></li>
       </ol>
     </div>
   </div>
 </section>
 
 <!-- =====================================================================
-     II · OBJETIVOS — línea temporal
+     II · OBJETIVOS
      ===================================================================== -->
 <section id="objetivos" aria-labelledby="t-objetivos">
 
@@ -179,7 +224,7 @@
       <div class="wrap opener__content">
         <p class="opener__label">Capítulo II · 2000–2015</p>
         <h2 class="opener__title" id="t-objetivos">Objetivos</h2>
-        <p class="opener__desc">Segundo Impacto, GEHIRN, los planes de SEELE y Gendo, y los vínculos que marcarán a los pilotos.</p>
+        <p class="opener__desc">Quince años de preparativos: una catástrofe provocada, un proyecto secreto y las heridas que arrastrarán los pilotos.</p>
       </div>
     </div>
   </div>
@@ -188,29 +233,29 @@
     <div class="tl__rail" aria-hidden="true"><span></span></div>
     <div class="wrap">
 
-      <article class="tl__item t-red" id="segundo-impacto">
+      <article class="tl__item t-red" id="segundo-impacto" data-toc="Segundo Impacto">
         <div class="tl__mark"><span class="tl__year">2000</span></div>
         <div class="tl__body">
           <p class="kicker">13 de septiembre / Contacto con Adán</p>
           <h3 class="h-xl">El Segundo Impacto</h3>
-          <p class="lead">Una expedición a la Antártida despierta a Adán. SEELE lo reduce a un embrión con la Lanza de Longinus y la liberación de energía arrasa el planeta.</p>
+          <p class="lead">Una expedición despierta a Adán en la Antártida. SEELE lo reduce a un embrión con la Lanza de Longinus, y la energía que se libera arrasa medio planeta.</p>
           <figure class="shot shot--inline"><div class="shot__frame"><img src="img/01-segundo-impacto.jpg" alt="Las alas de luz del Segundo Impacto vistas desde el espacio" loading="lazy" decoding="async"><div class="shot__ph" aria-hidden="true"><span>Imagen 01</span><code>img/01-segundo-impacto.jpg</code></div></div><figcaption>El Segundo Impacto visto desde la órbita</figcaption></figure>
           <div class="cols">
             <div class="block">
-              <h4 class="h-m">La versión oficial</h4>
-              <p>La Expedición Katsuragi, dirigida por el padre de Misato, investiga a Adán con la promesa de una fuente de energía ilimitada (la teoría del Súper Solenoide, base del futuro Motor S²). Un experimento de contacto con el gigante provoca su despertar.</p>
+              <h4 class="h-m">Lo que se contó</h4>
+              <p>La Expedición Katsuragi, dirigida por el padre de Misato, estudia a Adán con la promesa de conseguir energía ilimitada. Un experimento de contacto con el gigante lo despierta.</p>
             </div>
             <div class="block">
-              <h4 class="h-m">El plan real de SEELE</h4>
-              <p>SEELE sabía que el experimento despertaría a Adán. Quería reducirlo a un estado embrionario con la Lanza antes de que recuperase todo su poder, porque un despertar completo habría extinguido la vida descendiente de Lilith. La energía liberada es el Segundo Impacto.</p>
+              <h4 class="h-m">Lo que de verdad pasó</h4>
+              <p>SEELE sabía que el experimento despertaría a Adán, y lo dejó ocurrir. Su objetivo era dormirlo con la Lanza antes de que recuperara todo su poder, porque eso habría acabado con la vida de Lilith, es decir, con nosotros.</p>
             </div>
           </div>
 
           <div class="atdemo reveal">
             <div>
-              <p class="kicker">Prueba interactiva</p>
+              <p class="kicker">Pruébalo</p>
               <h4 class="h-l">Campo AT</h4>
-              <p style="margin-top:12px">El Campo AT es la frontera que da a cada ser una forma propia y lo separa de los demás. El anticampo AT la anula y devuelve los cuerpos al LCL. En el Segundo Impacto, Adán libera un anticampo que afecta a la Antártida, no a todo el planeta.</p>
+              <p style="margin-top:12px">Cada ser vivo tiene un Campo AT: la frontera que le da forma y lo separa de los demás. Un anticampo AT borra esa frontera y deshace los cuerpos en LCL. En el Segundo Impacto, Adán liberó uno que afectó a la Antártida.</p>
               <button class="atdemo__btn" type="button" aria-pressed="false">Activar el anticampo AT</button>
               <p class="atdemo__state" aria-live="polite">Estado: cada ser conserva su forma y su frontera.</p>
             </div>
@@ -226,192 +271,189 @@
 
           <aside class="note reveal">
             <span class="note__label">Dato</span>
-            Kaworu Nagisa nace el mismo día del Segundo Impacto: en él se deposita el alma de Adán. Esto explica su papel al final de la serie.
+            Kaworu Nagisa nace ese mismo día, y en él queda el alma de Adán. Lo entenderás al final de la serie.
           </aside>
         </div>
       </article>
 
-      <article class="tl__item t-red" id="consecuencias">
+      <article class="tl__item t-red" id="consecuencias" data-toc="Consecuencias">
         <div class="tl__mark"><span class="tl__year">2000</span></div>
         <div class="tl__body">
           <p class="kicker">Misato / Consecuencias</p>
           <h3 class="h-xl">Misato y el mundo después</h3>
-          <p class="lead">Misato es la única superviviente del lugar del desastre. El mundo pierde a la mitad de su población y SEELE aprovecha el caos para afianzar su control.</p>
+          <p class="lead">De todos los que estaban allí, solo sobrevive una niña: Misato. Fuera, el mundo pierde a la mitad de su población.</p>
           <div class="cols">
             <div class="block">
               <h4 class="h-m">Única superviviente</h4>
-              <p>Su padre la introduce en una cápsula de salvamento y muere. Misato queda traumatizada y pasa dos años sin hablar (afasia). La cicatriz de su pecho procede de ese día.</p>
-              <p>Gendo Ikari también sobrevive: había abandonado la Antártida el día anterior, llevándose los datos de la investigación.</p>
+              <p>Su padre la mete en una cápsula de salvamento y muere. Misato pasa dos años sin poder hablar, y la cicatriz que lleva en el pecho es de ese día. Gendo Ikari también se salva: se había marchado la víspera, llevándose los datos de la investigación.</p>
             </div>
             <div class="block">
-              <h4 class="h-m">Consecuencias</h4>
-              <p>El deshielo provoca maremotos e inundaciones, y el desplazamiento del eje terrestre altera el clima: en Japón el verano se vuelve perpetuo. Siguen guerras, hambrunas y crisis internacionales.</p>
-              <p>A través de la ONU, SEELE difunde una explicación falsa: un meteorito que viajaba casi a la velocidad de la luz habría impactado en la Antártida.</p>
+              <h4 class="h-m">Un mundo roto</h4>
+              <p>Los polos se derriten, suben los mares y el eje de la Tierra se desplaza: en Japón ya siempre es verano. Llegan guerras y hambrunas. Mientras, SEELE hace circular una versión falsa: un meteorito cayó en la Antártida.</p>
             </div>
           </div>
         </div>
       </article>
 
-      <article class="tl__item t-red" id="angeles">
+      <article class="tl__item t-red" id="angeles" data-toc="Los Ángeles">
         <div class="tl__mark"><span class="tl__year tl__year--word">Amenaza</span></div>
         <div class="tl__body">
           <p class="kicker">Adán contra Lilith</p>
           <h3 class="h-xl">Los Ángeles</h3>
-          <p class="lead">Los Ángeles, descendientes de Adán, son la amenaza que SEELE espera tras el Segundo Impacto. Su llegada enfrenta a dos descendencias de semillas distintas.</p>
+          <p class="lead">Los Ángeles son los hijos de Adán, y SEELE sabe que vendrán. En el fondo es una disputa entre dos familias por el mismo planeta.</p>
           <div class="pair stagger">
-            <div class="t-lime"><p class="kicker">Descendencia de Lilith</p><h4>Especies</h4><p>Se adaptan a los ecosistemas y evolucionan. La humanidad, los <em>Lilin</em>, es en realidad el <strong>decimoctavo Ángel</strong>.</p></div>
-            <div class="t-red"><p class="kicker">Descendencia de Adán</p><h4>Individuos únicos</h4><p>Gigantescos, con un núcleo y un Motor S² que les da energía propia.</p></div>
+            <div class="t-lime"><p class="kicker">Descendencia de Lilith</p><h4>Especies</h4><p>Se adaptan y evolucionan. La humanidad, los <em>Lilin</em>, es en realidad el <strong>decimoctavo Ángel</strong>.</p></div>
+            <div class="t-red"><p class="kicker">Descendencia de Adán</p><h4>Individuos únicos</h4><p>Gigantes, cada uno distinto, con un núcleo y un Motor S² que les da energía propia.</p></div>
           </div>
-          <figure class="shot shot--inline"><div class="shot__frame"><img src="img/02-lilith-terminal-dogma.jpg" alt="Misato y Kaji ante Lilith crucificada en Terminal Dogma" loading="lazy" decoding="async"><div class="shot__ph" aria-hidden="true"><span>Imagen 02</span><code>img/02-lilith-terminal-dogma.jpg</code></div></div><figcaption>Misato y Kaji ante Lilith, a la que creen Adán · ep. 15</figcaption></figure>
+          <figure class="shot shot--inline"><div class="shot__frame"><img src="img/02-lilith-terminal-dogma.jpg" alt="Misato y Shinji ante Lilith crucificada en Terminal Dogma" loading="lazy" decoding="async"><div class="shot__ph" aria-hidden="true"><span>Imagen 02</span><code>img/02-lilith-terminal-dogma.jpg</code></div></div><figcaption>Misato y Shinji ante Lilith en Terminal Dogma</figcaption></figure>
           <div class="block">
-            <h4 class="h-m">Por qué atacan <span class="nowrap">Tokio-3</span></h4>
-            <p>Los Ángeles buscan reunirse con Adán, que creen bajo NERV, en Terminal Dogma. Si un Ángel entrase en contacto con él, se desencadenaría un Tercer Impacto que borraría la vida de Lilith. Lo que NERV guarda allí es en realidad Lilith, crucificada y atravesada por una lanza. La amenaza impulsa el Proyecto Evangelion. <a href="#anexos">Ver la lista de Ángeles</a>.</p>
+            <h4 class="h-m">¿Por qué atacan <span class="nowrap">Tokio-3</span>?</h4>
+            <p>Creen que Adán está bajo NERV, en Terminal Dogma, y quieren llegar hasta él. Si un Ángel lo tocara, se desencadenaría un Tercer Impacto y la vida de Lilith desaparecería. Lo curioso es que allí abajo no está Adán, sino Lilith, crucificada y atravesada por una lanza. Para frenarlos nace el Proyecto Evangelion.</p>
           </div>
         </div>
       </article>
 
-      <article class="tl__item t-lime" id="proyecto-e">
+      <article class="tl__item t-lime" id="proyecto-e" data-toc="Proyecto E">
         <div class="tl__mark"><span class="tl__year">2001</span></div>
         <div class="tl__body">
           <p class="kicker">GEHIRN / Nacimiento del Proyecto E</p>
           <h3 class="h-xl">El Proyecto Evangelion</h3>
-          <p class="lead">Nace Shinji Ikari. SEELE impulsa GEHIRN para crear armas capaces de enfrentarse a los Ángeles. Su sede se instala en el Geofront, que no es una caverna excavada, sino el interior de la Luna Negra.</p>
+          <p class="lead">Nace Shinji. Al mismo tiempo, SEELE pone en marcha GEHIRN, un laboratorio para fabricar armas contra los Ángeles. Se instala en el Geofront, que no es una cueva cualquiera: es el interior de la Luna Negra.</p>
           <div class="cols">
             <div class="block">
               <h4 class="h-m">Yui y Gendo</h4>
-              <p>Yui es una científica brillante vinculada a SEELE. Gendo Rokubungi la conoce en la universidad y, al casarse, adopta su apellido. Ambos acaban dirigiendo el desarrollo de los Evas junto a Kozo Fuyutsuki, antiguo profesor de Yui y futuro subcomandante de NERV.</p>
+              <p>Yui es una científica brillante con contactos en SEELE. Gendo, entonces Rokubungi, la conoce en la universidad y al casarse toma su apellido. Los dos acaban dirigiendo el desarrollo de los Evas junto a Kozo Fuyutsuki, antiguo profesor de Yui.</p>
             </div>
             <div class="block">
-              <h4 class="h-m">Defensa y ritual</h4>
-              <p>El Eva-01 se crea a partir de Lilith; el Eva-02 y las unidades posteriores, a partir de Adán. Tras muchos intentos fallidos, las unidades funcionales sirven como defensa frente a los Ángeles y como pieza de los planes ocultos de SEELE.</p>
+              <h4 class="h-m">Arma y pieza del plan</h4>
+              <p>El Eva-01 se crea a partir de Lilith; el Eva-02 y los siguientes, a partir de Adán. Tras muchos fracasos, los Evas sirven para defenderse de los Ángeles y, sin que casi nadie lo sepa, para los planes de SEELE.</p>
             </div>
           </div>
         </div>
       </article>
 
-      <article class="tl__item t-lav" id="yui">
+      <article class="tl__item t-lav" id="yui" data-toc="Yui">
         <div class="tl__mark"><span class="tl__year">2004</span></div>
         <div class="tl__body">
           <p class="kicker">Experimento de contacto</p>
           <h3 class="h-xl">La desaparición de Yui</h3>
-          <p class="lead">Durante un experimento de contacto con el Eva-01, el cuerpo de Yui desaparece y su alma queda dentro de la unidad. Shinji, con tres años, lo presencia.</p>
+          <p class="lead">Shinji tiene tres años cuando ve desaparecer a su madre. Yui entra en el Eva-01 para un experimento y no vuelve a salir: su cuerpo se disuelve y su alma se queda dentro de la unidad.</p>
           <div class="cols">
             <div class="block">
-              <h4 class="h-m">Eva-01</h4>
-              <p>Yui parece asumir el riesgo de forma consciente. En The End of Evangelion se insinúa su motivo: convertir el Eva en un testimonio eterno de que la humanidad existió. Desde dentro, protegerá a Shinji siempre que lo pilote.</p>
+              <h4 class="h-m">Lo que quería Yui</h4>
+              <p>Todo apunta a que sabía lo que hacía. En la película se insinúa su motivo: que el Eva fuera una prueba eterna de que la humanidad existió. Desde dentro, protegerá a Shinji cada vez que lo pilote.</p>
             </div>
             <div class="block">
-              <h4 class="h-m">Gendo Ikari</h4>
-              <p>La pérdida lo destroza. Deja a su hijo al cuidado de un tutor y se desentiende de él. Sigue aparentando fidelidad a SEELE, pero desarrolla un plan propio: recuperar a Yui. Para Shinji, esa pérdida se convierte en abandono.</p>
+              <h4 class="h-m">Lo que hizo Gendo</h4>
+              <p>La pérdida lo hunde, pero en vez de cuidar de su hijo lo deja con un tutor y se olvida de él. Sigue trabajando para SEELE, aunque ya solo le mueve una cosa: recuperar a Yui. Para Shinji, aquello es simplemente un abandono.</p>
             </div>
           </div>
           <aside class="note">
             <span class="note__label">Interpretación</span>
-            Que Yui quisiera además bloquear el control de SEELE o proteger específicamente a Shinji es una lectura de sus actos, no una explicación explícita de la obra.
+            Que Yui quisiera además frenar a SEELE o proteger a Shinji en concreto es una lectura de sus actos; la obra no lo dice.
           </aside>
         </div>
       </article>
 
-      <article class="tl__item" id="planes">
+      <article class="tl__item" id="planes" data-toc="Los planes">
         <div class="tl__mark"><span class="tl__year tl__year--word">Plan</span></div>
         <div class="tl__body">
           <p class="kicker">Objetivo oculto / Complementación</p>
-          <h3 class="h-xl">Los planes de SEELE y de Gendo</h3>
-          <p class="lead">Ambos quieren la Complementación Humana, pero con fines opuestos, y ambos dependen de fuerzas que no controlan por completo.</p>
+          <h3 class="h-xl">Lo que quieren SEELE y Gendo</h3>
+          <p class="lead">Los dos persiguen la Complementación Humana, pero por motivos opuestos. Y los dos dependen de cosas que no controlan del todo.</p>
           <div class="pair stagger">
-            <div class="t-red"><p class="kicker">SEELE</p><h4>Unión colectiva</h4><p>Reunir todas las almas humanas en un único ser. Según los Manuscritos, antes deben ser derrotados todos los Ángeles. El Eva-01, con la Lanza, será el recipiente del ritual.</p></div>
-            <div class="t-lav"><p class="kicker">Gendo</p><h4>Reencontrar a Yui</h4><p>Aparenta servir al plan colectivo, pero quiere dirigirlo él: fusionar el embrión de Adán con Lilith a través de Rei y reunirse con Yui dentro del Eva-01.</p></div>
+            <div class="t-red"><p class="kicker">SEELE</p><h4>Unir a todos</h4><p>Fundir a toda la humanidad en un único ser. Según los Manuscritos, primero tienen que caer todos los Ángeles. Después, el Eva-01 y la Lanza servirán para el ritual.</p></div>
+            <div class="t-lav"><p class="kicker">Gendo</p><h4>Volver con Yui</h4><p>Finge colaborar, pero quiere dirigir el proceso él: unir el embrión de Adán con Lilith a través de Rei y reencontrarse con Yui dentro del Eva-01.</p></div>
           </div>
           <div class="cols">
             <div class="block">
-              <h4 class="h-m">La Complementación Humana</h4>
-              <p>También llamada Instrumentalización Humana o evolución artificial. No se trata de que Lilith produzca más descendientes, sino de reunir de nuevo en ella a toda la vida que ya ha creado. Un anticampo AT global disolvería las barreras entre individuos.</p>
+              <h4 class="h-m">¿Qué es la Complementación?</h4>
+              <p>También se llama Instrumentalización. La idea es devolver a Lilith toda la vida que salió de ella: un anticampo AT a escala mundial borraría las fronteras entre personas y quedaría un solo ser. Sin soledad, pero también sin individuos.</p>
             </div>
             <div class="block">
               <h4 class="h-m">El embrión de Adán</h4>
-              <p>Ryoji Kaji, antigua pareja de Misato en la universidad, trabaja como agente doble (y luego triple) para NERV, SEELE y el gobierno japonés. Es él quien entrega a Gendo el embrión de Adán. Gendo acaba implantándolo en su mano derecha.</p>
+              <p>Ryoji Kaji, antigua pareja de Misato, trabaja a la vez para NERV, SEELE y el gobierno japonés. Es él quien le lleva a Gendo el embrión de Adán, que Gendo acaba implantándose en la mano derecha.</p>
             </div>
           </div>
         </div>
       </article>
 
-      <article class="tl__item t-red" id="asuka-kyoko">
+      <article class="tl__item t-red" id="asuka-kyoko" data-toc="Asuka y Kyoko">
         <div class="tl__mark"><span class="tl__year tl__year--word">Alemania</span></div>
         <div class="tl__body">
           <p class="kicker">Asuka / Unidad 02</p>
-          <h3 class="h-xl">Asuka Langley Soryu y Kyoko</h3>
-          <p class="lead">El contacto de Kyoko, madre de Asuka, con el Eva-02 deja parte de su alma dentro de la unidad. Su deterioro termina en suicidio, y Asuka construye su identidad sobre esa herida.</p>
+          <h3 class="h-xl">Asuka y su madre</h3>
+          <p class="lead">Kyoko, la madre de Asuka, participa en las pruebas del Eva-02 y parte de su alma se queda dentro. Lo que viene después marca a su hija para siempre.</p>
           <div class="cols">
             <div class="block">
-              <h4 class="h-m">Kyoko Zeppelin Soryu</h4>
-              <p>En la sede alemana se desarrolla el Eva-02, creado a partir de Adán. Kyoko participa como sujeto experimental. A diferencia de Yui, su cuerpo permanece fuera, pero su mente se quiebra: llega a tratar a una muñeca como si fuera su hija. Además, su marido mantiene una relación con la médica que la atiende.</p>
+              <h4 class="h-m">Kyoko</h4>
+              <p>A diferencia de Yui, su cuerpo sigue fuera, pero su mente se rompe: llega a tratar a una muñeca como si fuera su hija. Para colmo, su marido tiene una relación con la médica que la atiende.</p>
             </div>
             <div class="block">
               <h4 class="h-m">«No soy una muñeca»</h4>
-              <p>Asuka encuentra a su madre ahorcada el día en que la eligen piloto. Desde entonces necesita demostrar que es valiosa y que no necesita a nadie. De ahí su rechazo a Rei, a la que ve como una muñeca obediente. No sabe que el alma de su madre está en el Eva-02.</p>
+              <p>El día en que eligen a Asuka como piloto, se encuentra a su madre ahorcada. Desde entonces se empeña en demostrar que vale y que no necesita a nadie. Por eso detesta a Rei, a la que ve como una muñeca obediente. No sabe que su madre sigue en el Eva-02.</p>
             </div>
           </div>
         </div>
       </article>
 
-      <article class="tl__item t-lime" id="rei">
+      <article class="tl__item t-lime" id="rei" data-toc="Rei">
         <div class="tl__mark"><span class="tl__year">2010</span></div>
         <div class="tl__body">
           <p class="kicker">Rei Ayanami / Continuidad del alma</p>
-          <h3 class="h-xl">Rei, el recipiente de Lilith</h3>
-          <p class="lead">Rei es un clon creado con material genético de Yui que alberga el alma de Lilith. Hay varios cuerpos de reserva: si uno muere, otro recibe el alma.</p>
+          <h3 class="h-xl">Quién es Rei</h3>
+          <p class="lead">Rei es un clon hecho con material genético de Yui que lleva dentro el alma de Lilith. Y no hay una sola: hay cuerpos de repuesto esperando por si muere.</p>
           <div class="cols">
             <div class="block">
               <h4 class="h-m">Los clones</h4>
-              <p>GEHIRN necesita disponer de Lilith sin depender de su voluntad. Crea cuerpos a partir de los restos de Yui recuperados del Eva-01 y los mantiene en un tanque de LCL bajo NERV. Uno actúa como cuerpo principal.</p>
+              <p>GEHIRN quiere tener a Lilith a mano sin depender de ella. Con los restos de Yui que recupera del Eva-01 fabrica varios cuerpos y los guarda en un tanque bajo NERV. Uno hace de Rei «oficial».</p>
             </div>
             <div class="block">
               <h4 class="h-m">Rei I</h4>
-              <p>En 2010, Gendo presenta a una niña como la hija de un conocido a la que cuida. Su origen queda oculto al personal. Las distintas Rei no conservan exactamente la misma personalidad: cambiar de cuerpo no garantiza una continuidad emocional.</p>
+              <p>En 2010, Gendo aparece con una niña y dice que es hija de un conocido. Nadie sabe de dónde ha salido. Ojo: cada Rei tiene su propia personalidad, así que cambiar de cuerpo no es seguir siendo la misma persona.</p>
             </div>
           </div>
         </div>
       </article>
 
-      <article class="tl__item t-lime" id="naoko">
+      <article class="tl__item t-lime" id="naoko" data-toc="De GEHIRN a NERV">
         <div class="tl__mark"><span class="tl__year">2010</span></div>
         <div class="tl__body">
           <p class="kicker">Naoko / MAGI / Ruptura</p>
           <h3 class="h-xl">De GEHIRN a NERV</h3>
-          <p class="lead">Naoko Akagi, creadora del superordenador MAGI, mata a Rei I y se suicida. Ese mismo año, NERV sustituye a GEHIRN bajo el mando de Gendo.</p>
+          <p class="lead">Naoko Akagi, creadora del superordenador MAGI, mata a Rei I y después se quita la vida. Ese mismo año, GEHIRN pasa a llamarse NERV, con Gendo al mando.</p>
           <div class="cols">
             <div class="block">
               <h4 class="h-m">Naoko y Rei I</h4>
-              <p>Naoko mantiene una relación con Gendo, pero él sigue obsesionado con Yui y la utiliza. Rei I le repite que Gendo la llama «vieja bruja». Naoko la estrangula y después se lanza al vacío desde la sala de MAGI.</p>
+              <p>Naoko tiene una relación con Gendo y cree que hay futuro, pero él sigue pensando en Yui y solo la usa. Un día, Rei I le suelta que Gendo la llama «vieja bruja». Naoko la estrangula y se lanza al vacío.</p>
             </div>
             <div class="block">
-              <h4 class="h-m">Rei II y NERV</h4>
-              <p>El alma de Lilith pasa a un segundo cuerpo: Rei II. NERV hereda las instalaciones y el personal de GEHIRN. MAGI conserva tres facetas de la personalidad de Naoko: científica, madre y mujer.</p>
-              <p>Su hija, <strong>Ritsuko Akagi</strong>, ocupa su lugar como científica jefe de NERV. Como su madre, acabará manteniendo una relación con Gendo y siendo utilizada por él.</p>
+              <h4 class="h-m">Rei II, Ritsuko y NERV</h4>
+              <p>El alma de Lilith pasa a otro cuerpo: Rei II. MAGI conserva tres facetas de Naoko: la científica, la madre y la mujer. Su hija, <strong>Ritsuko</strong>, ocupa su puesto y, como ella, acabará con Gendo y siendo utilizada.</p>
             </div>
           </div>
         </div>
       </article>
 
-      <article class="tl__item t-lime" id="eva-00">
+      <article class="tl__item t-lime" id="eva-00" data-toc="Eva-00">
         <div class="tl__mark"><span class="tl__year">2015</span></div>
         <div class="tl__body">
           <p class="kicker">Rei II / Activación del Eva-00</p>
-          <h3 class="h-xl">Necesidad frente a afecto</h3>
-          <p class="lead">En la prueba de activación, el Eva-00 pierde el control y casi mata a Rei. Gendo la rescata quemándose las manos: un mismo gesto con dos significados.</p>
+          <h3 class="h-xl">Un gesto, dos lecturas</h3>
+          <p class="lead">Poco antes de empezar la serie, el Eva-00 se descontrola en una prueba y casi mata a Rei. Gendo la saca de allí quemándose las manos.</p>
           <div class="cols">
             <div class="block">
-              <h4 class="h-m">Eva-00</h4>
-              <p>La unidad entra en descontrol y la cápsula queda expulsada. Gendo abre a mano la escotilla al rojo y se quema las palmas: por eso lleva guantes. Rei queda gravemente herida y el Eva-00, inutilizado.</p>
+              <h4 class="h-m">El accidente</h4>
+              <p>La cápsula sale despedida. Gendo abre la escotilla, que está al rojo vivo, con sus propias manos: por eso siempre lleva guantes. Rei queda malherida y el Eva-00, fuera de servicio.</p>
             </div>
             <div class="block">
-              <h4 class="h-m">Dos lecturas del rescate</h4>
-              <p>Para Gendo, Rei es imprescindible para recuperar a Yui. Rei lo interpreta como cariño y desarrolla sentimientos hacia él. Esa desigualdad explica la obediencia de Rei II y el alejamiento de Rei III.</p>
+              <h4 class="h-m">Lo que significó</h4>
+              <p>Para Gendo, Rei es una pieza que no puede perder. Para Rei, aquello fue cariño, y se aferra a él. Esa diferencia explica lo obediente que es Rei II y lo distante que será Rei III.</p>
             </div>
           </div>
           <aside class="note">
             <span class="note__label">Sin resolver</span>
-            La serie no explica por qué el Eva-00 se descontrola. Que contenga el alma de Rei I o de Naoko son teorías de fans.
+            La serie no explica por qué se descontrola el Eva-00. Que tenga dentro el alma de Rei I o de Naoko son teorías de los fans.
           </aside>
         </div>
       </article>
@@ -421,7 +463,7 @@
   <div class="statement" data-progress="pin">
     <div class="statement__sticky"><div class="wrap">
       <p class="statement__text">No basta con derrotar a los Ángeles.</p>
-      <p class="statement__note">Para SEELE y para Gendo, los Ángeles son solo el primer obstáculo. Lo que de verdad persiguen empieza cuando cae el último.</p>
+      <p class="statement__note">Para SEELE y para Gendo, los Ángeles son solo el primer paso. Lo que de verdad buscan empieza cuando cae el último.</p>
     </div></div>
   </div>
 </section>
@@ -437,7 +479,7 @@
       <div class="wrap opener__content">
         <p class="opener__label">Capítulo III · La serie, 2015</p>
         <h2 class="opener__title" id="t-conflicto">Conflicto</h2>
-        <p class="opener__desc">Shinji, los Evas y los conflictos emocionales de los pilotos.</p>
+        <p class="opener__desc">Empieza la serie. Unos adolescentes pilotan armas gigantes mientras intentan, sin mucho éxito, entenderse a sí mismos y a los demás.</p>
       </div>
     </div>
   </div>
@@ -445,225 +487,223 @@
   <div class="statement t-lav" data-progress="pin">
     <div class="statement__sticky"><div class="wrap">
       <p class="statement__text">Desear cercanía.<br>Temer el rechazo.</p>
-      <p class="statement__note">El dilema del erizo: la parábola de Schopenhauer que da título al episodio 4.</p>
+      <p class="statement__note">El dilema del erizo, la parábola de Schopenhauer que da título al episodio 4.</p>
     </div></div>
   </div>
 
-  <div class="sec t-lav" id="shinji">
+  <div class="sec t-lav" id="shinji" data-toc="Shinji">
     <div class="wrap split">
       <div class="split__aside">
         <p class="kicker">Inicio de la serie / Episodio 1</p>
-        <h3 class="h-xl">Shinji Ikari y el dilema del erizo</h3>
-        <p class="lead">Gendo llama a su hijo después de once años de abandono, no para recuperarlo, sino porque necesita que pilote el Eva-01.</p>
+        <h3 class="h-xl">Shinji y el dilema del erizo</h3>
+        <p class="lead">Después de once años sin apenas hablarle, Gendo llama a su hijo. No para recuperarlo, sino porque necesita que pilote el Eva-01.</p>
         <figure class="shot "><div class="shot__frame"><img src="img/03-primer-combate.jpg" alt="El Eva-01 frente a Sachiel en Tokio-3" loading="lazy" decoding="async"><div class="shot__ph" aria-hidden="true"><span>Imagen 03</span><code>img/03-primer-combate.jpg</code></div></div><figcaption>El Eva-01 contra Sachiel · ep. 1–2</figcaption></figure>
       </div>
       <ol class="points">
-        <li class="reveal"><h4>La llamada de Gendo</h4><p>Shinji tiene 14 años. Gendo confía en que Yui permitirá que la unidad funcione para proteger a su hijo. Misato lo recoge y lo lleva a NERV. Con Sachiel atacando la ciudad y Rei herida, Gendo le exige pilotar sin preparación.</p></li>
-        <li class="reveal"><h4>El dilema</h4><p>Los erizos quieren acercarse para darse calor, pero sus púas los hieren. Shinji desea cariño y aprobación, pero teme el daño, y por eso se aísla antes de arriesgar una relación.</p></li>
-        <li class="reveal"><h4>El verdadero conflicto</h4><p>No es si podrá manejar un Evangelion, sino si puede confiar en otros y aceptar que acercarse implica exponerse. Su primera batalla empieza dentro de ese abandono.</p></li>
+        <li class="reveal"><h4>La llamada</h4><p>Shinji tiene 14 años. Gendo confía en que Yui hará funcionar el Eva-01 si quien lo pilota es su hijo. Misato lo recoge en la estación y, con el Ángel Sachiel atacando la ciudad y Rei herida, Gendo le exige subirse sin ninguna preparación.</p></li>
+        <li class="reveal"><h4>El dilema</h4><p>Los erizos quieren juntarse para darse calor, pero se pinchan con las púas. A Shinji le pasa igual: necesita cariño y aprobación, pero le da tanto miedo que le hagan daño que prefiere encerrarse.</p></li>
+        <li class="reveal"><h4>La verdadera batalla</h4><p>La pregunta no es si sabrá manejar un Evangelion, sino si podrá confiar en alguien. Su primera batalla empieza ahí, con un padre que lo abandonó y lo vuelve a usar.</p></li>
       </ol>
     </div>
   </div>
 
-  <div class="sec" id="tokio-3">
+  <div class="sec" id="tokio-3" data-toc="Tokio-3">
     <div class="wrap">
       <div class="sec__head sec__head--shot reveal"><div>
         <p class="kicker">Episodios 2–16</p>
         <h3 class="h-xl">La vida en <span class="nowrap">Tokio-3</span></h3>
-        <p class="lead">Entre combate y combate se construyen las relaciones que sostienen el final. Sin estos momentos, la playa, el sacrificio de Rei o la muerte de Misato pierden peso.</p>
+        <p class="lead">Entre combate y combate se forman las relaciones que sostienen el final. Sin estos momentos, la playa, el sacrificio de Rei o la muerte de Misato no pesarían igual.</p>
       </div>
         <figure class="shot "><div class="shot__frame"><img src="img/03b-shamshel.jpg" alt="El Eva-01 contra Shamshel al atardecer" loading="lazy" decoding="async"><div class="shot__ph" aria-hidden="true"><span>Imagen 03b</span><code>img/03b-shamshel.jpg</code></div></div><figcaption>El Eva-01 contra Shamshel, segundo combate · ep. 3</figcaption></figure>
       </div>
       <figure class="shot shot--pano"><div class="shot__frame"><img src="img/04-operacion-yashima.jpg" alt="Shinji y Rei sentados en sus plataformas la noche de la Operación Yashima" loading="lazy" decoding="async"><div class="shot__ph" aria-hidden="true"><span>Imagen 04</span><code>img/04-operacion-yashima.jpg</code></div></div><figcaption>Shinji y Rei antes de la Operación Yashima · ep. 6</figcaption></figure>
       <ol class="eps stagger">
-        <li class="t-lav"><span class="eps__n">2–4</span><h4>Misato acoge a Shinji</h4><p>Misato se convierte en su tutora y lo lleva a vivir con ella. Tras su segundo combate, Shinji huye de NERV; acaba volviendo, pero sin saber todavía por qué pilota.</p></li>
-        <li class="t-lime"><span class="eps__n">5–6</span><h4>Operación Yashima</h4><p>Contra Ramiel, Rei protege a Shinji con su cuerpo. Él la saca de la cápsula llorando de alivio y le pide que sonría. Es la primera vez que Rei lo hace.</p></li>
-        <li class="t-red"><span class="eps__n">8–9</span><h4>Llega Asuka</h4><p>Segura, competitiva y brillante, se instala en casa de Misato con Shinji. Para vencer a Israfel tienen que sincronizar sus movimientos: convivencia forzada y rivalidad constante.</p></li>
-        <li class="t-lav"><span class="eps__n">12</span><h4>«Bien hecho, Shinji»</h4><p>Tras detener a Sahaquiel, Gendo felicita a su hijo por primera vez. Esas dos palabras bastan para que Shinji siga pilotando: su motor es la aprobación de su padre.</p></li>
-        <li class="t-lav"><span class="eps__n">15</span><h4>Mentiras y silencios</h4><p>Kaji y Misato retoman su relación. Shinji y Gendo visitan juntos la tumba de Yui y apenas hablan. Asuka besa a Shinji «por aburrimiento» y corre a enjuagarse la boca: ninguno sabe acercarse al otro.</p></li>
-        <li class="t-lav"><span class="eps__n">16</span><h4>Leliel</h4><p>Atrapado en un Mar de Dirac, Shinji se enfrenta a sí mismo en un diálogo interior que anticipa los episodios 25 y 26. El Eva-01 se libera desgarrando al Ángel desde dentro. Ese día, la sincronización de Shinji supera a la de Asuka, y empieza el derrumbe de ella.</p></li>
+        <li class="t-lav"><span class="eps__n">2–4</span><h4>Misato acoge a Shinji</h4><p>Misato se convierte en su tutora y se lo lleva a vivir con ella. Tras su segundo combate, Shinji se escapa de NERV. Vuelve, pero sin tener claro por qué pilota.</p></li>
+        <li class="t-lime"><span class="eps__n">5–6</span><h4>Operación Yashima</h4><p>Contra Ramiel, Rei se pone delante para proteger a Shinji. Él la saca de la cápsula llorando de alivio y le pide que sonría. Y Rei, por primera vez, sonríe.</p></li>
+        <li class="t-red"><span class="eps__n">8–9</span><h4>Llega Asuka</h4><p>Segura, competitiva y con muy poca paciencia, se muda a casa de Misato con Shinji. Para vencer a Israfel tienen que moverse a la vez: convivencia obligada y piques constantes.</p></li>
+        <li class="t-lav"><span class="eps__n">12</span><h4>«Bien hecho, Shinji»</h4><p>Después de detener a Sahaquiel, Gendo felicita a su hijo por primera vez. Dos palabras, y a Shinji le bastan para seguir. Lo que le mueve es que su padre lo apruebe.</p></li>
+        <li class="t-lav"><span class="eps__n">15</span><h4>Mentiras y silencios</h4><p>Kaji y Misato vuelven a estar juntos. Shinji y Gendo visitan la tumba de Yui y casi no se hablan. Asuka besa a Shinji «porque se aburre» y corre a enjuagarse la boca: ninguno sabe acercarse al otro.</p></li>
+        <li class="t-lav"><span class="eps__n">16</span><h4>Leliel</h4><p>Atrapado dentro del Ángel, Shinji tiene una conversación consigo mismo que adelanta los episodios 25 y 26. El Eva-01 sale desgarrando al Ángel desde dentro. Ese día, Shinji supera a Asuka en sincronización, y ella empieza a hundirse.</p></li>
       </ol>
     </div>
   </div>
 
-  <div class="sec" id="evas">
+  <div class="sec" id="evas" data-toc="Evas y pilotos">
     <div class="wrap">
       <div class="sec__head reveal">
         <p class="kicker">Pilotos / Evas</p>
         <h3 class="h-xl">Los Evangelion y sus pilotos</h3>
-        <p class="lead">Los Evas no son robots: son organismos biológicos con alma, cubiertos por una armadura que también funciona como sistema de contención.</p>
+        <p class="lead">Los Evas no son robots. Son seres vivos, con alma, metidos dentro de una armadura que en realidad sirve para tenerlos controlados.</p>
       </div>
       <div class="evas stagger">
-        <div class="eva" style="--c:var(--lime)"><div class="eva__num">00</div><h4>Rei Ayanami</h4><p class="kicker">First Children</p><p>Prototipo. Su activación fue inestable y Gendo rescató a Rei quemándose las manos.</p></div>
-        <div class="eva" style="--c:var(--lavender)"><div class="eva__num">01</div><h4>Shinji Ikari</h4><p class="kicker">Third Children</p><p>Alberga el alma de Yui, que se manifiesta cuando la unidad actúa por sí misma.</p></div>
-        <div class="eva" style="--c:var(--red)"><div class="eva__num">02</div><h4>Asuka Langley Soryu</h4><p class="kicker">Second Children</p><p>Su compatibilidad depende de un vínculo materno que Asuka no comprende.</p></div>
+        <div class="eva" style="--c:var(--lime)"><div class="eva__num">00</div><h4>Rei Ayanami</h4><p class="kicker">First Children</p><p>El prototipo. Su primera activación salió mal y Gendo rescató a Rei quemándose las manos.</p></div>
+        <div class="eva" style="--c:var(--lavender)"><div class="eva__num">01</div><h4>Shinji Ikari</h4><p class="kicker">Third Children</p><p>Lleva dentro el alma de Yui, que aparece cuando la unidad actúa por su cuenta.</p></div>
+        <div class="eva" style="--c:var(--red)"><div class="eva__num">02</div><h4>Asuka Langley Soryu</h4><p class="kicker">Second Children</p><p>Funciona gracias a un vínculo con su madre que Asuka no conoce.</p></div>
       </div>
       <div class="cols stagger">
         <div class="block">
-          <h4 class="h-m">Organismos biológicos</h4>
-          <p>Pueden proteger a sus pilotos, desobedecer órdenes o reaccionar más allá del control humano (estado <em>berserk</em>). Dependen de un cable umbilical; sin él, su batería interna dura apenas unos minutos.</p>
+          <h4 class="h-m">Seres vivos</h4>
+          <p>Pueden proteger a su piloto, desobedecer o actuar solos (lo que se llama <em>berserk</em>). Funcionan conectados a un cable; sin él, su batería dura unos pocos minutos.</p>
         </div>
         <div class="block">
           <h4 class="h-m">La sincronización</h4>
-          <p>No es un control mecánico, sino una conexión biológica y psicológica. Cada Eva alberga el alma de la madre de su piloto. Por eso, según se insinúa, los candidatos son niños que han perdido a su madre, reunidos en la misma clase que Shinji.</p>
+          <p>No se pilota con mandos, sino con la mente. Cada Eva lleva dentro el alma de la madre de su piloto. Por eso, aunque no se dice abiertamente, los candidatos son niños que han perdido a su madre, y casualmente van todos a la clase de Shinji.</p>
         </div>
       </div>
     </div>
   </div>
 
-  <div class="sec t-lime" id="eva-04">
+  <div class="sec t-lime" id="eva-04" data-toc="Eva-04">
     <div class="wrap split">
       <div class="split__aside">
         <p class="kicker">Unidad 04 / Motor S² / Episodio 17</p>
         <h3 class="h-xl">El experimento con el Motor S²</h3>
-        <p class="lead">Al instalar un Motor S² en el Eva-04, la unidad y la Segunda Rama de NERV, en Nevada, desaparecen.</p>
+        <p class="lead">NERV intenta darle al Eva-04 un Motor S², la fuente de energía de los Ángeles. La unidad y toda la base de Nevada desaparecen.</p>
       </div>
       <div>
-        <div class="bigstat bigstat--stack reveal" style="margin-top:0"><div class="bigstat__num" data-count="89" data-suffix=" km">0 km</div><p>Radio aproximado de la zona borrada del mapa. NERV no sabe explicar qué ha ocurrido.</p></div>
+        <div class="bigstat bigstat--stack reveal" style="margin-top:0"><div class="bigstat__num" data-count="89" data-suffix=" km">0 km</div><p>Radio aproximado de la zona que se borró del mapa. Nadie en NERV sabe explicar qué pasó.</p></div>
         <ol class="points">
-          <li class="reveal"><h4>El motor</h4><p>El Motor S² da a los Ángeles energía sin alimentación externa. Instalarlo en un Eva lo liberaría del cable umbilical.</p></li>
-          <li class="reveal"><h4>La consecuencia</h4><p>El Eva-03, construido en la Primera Rama (Massachusetts), se envía a Japón por seguridad. NERV necesita un nuevo piloto.</p></li>
+          <li class="reveal"><h4>Por qué lo intentan</h4><p>Con un Motor S², un Eva ya no necesitaría el cable. Sería, en la práctica, imparable.</p></li>
+          <li class="reveal"><h4>La consecuencia</h4><p>Por si acaso, el Eva-03, construido en Massachusetts, se envía a Japón. Y hace falta alguien que lo pilote.</p></li>
         </ol>
         <aside class="note reveal">
           <span class="note__label">Matiz</span>
-          Relacionar la desaparición con un «Mar de Dirac» (como el del Ángel Leliel) es una hipótesis de los personajes, no una explicación confirmada.
+          Que la desaparición tenga que ver con un «Mar de Dirac», como el del Ángel Leliel, es una hipótesis de los personajes, no algo confirmado.
         </aside>
       </div>
     </div>
   </div>
 
-  <div class="sec t-lime" id="toji">
+  <div class="sec t-lime" id="toji" data-toc="Dummy Plug">
     <div class="wrap">
       <div class="sec__head sec__head--shot reveal"><div>
         <p class="kicker">Toji Suzuhara / Dummy Plug / Episodio 18</p>
         <h3 class="h-xl">El Dummy Plug</h3>
-        <p class="lead">Toji acepta pilotar el Eva-03 por su hermana. Un Ángel infecta la unidad y Gendo usa el Dummy Plug para que el Eva-01 la destruya ante la impotencia de Shinji.</p>
+        <p class="lead">Toji, compañero de clase de Shinji, acepta pilotar el Eva-03. Un Ángel se apodera de la unidad con él dentro, y Gendo obliga al Eva-01 a destruirla aunque Shinji se niega.</p>
       </div>
         <figure class="shot "><div class="shot__frame"><img src="img/05-dummy-plug.jpg" alt="El Eva-01, controlado por el Dummy Plug, destroza el Eva-03 al atardecer" loading="lazy" decoding="async"><div class="shot__ph" aria-hidden="true"><span>Imagen 05</span><code>img/05-dummy-plug.jpg</code></div></div><figcaption>El Dummy Plug · ep. 18</figcaption></figure>
       </div>
       <ol class="steps stagger">
-        <li><strong>Toji</strong><span>Compañero de clase de Shinji. Acepta ser el Fourth Children a cambio de que su hermana, herida durante el primer combate de Shinji, sea trasladada al hospital de NERV.</span></li>
-        <li><strong>Contaminación</strong><span>Durante la prueba de activación, Bardiel, el decimotercer Ángel, toma el control del Eva-03 con Toji dentro. NERV pasa a tratar la unidad como un Ángel.</span></li>
-        <li><strong>Dummy Plug</strong><span>Shinji se niega a luchar contra una unidad que lleva a otro niño. Gendo activa el Dummy Plug, un pilotaje automático basado en datos de Rei, y el Eva-01 despedaza al Eva-03 y aplasta su cápsula.</span></li>
+        <li><strong>Toji</strong><span>Acepta ser piloto a cambio de que trasladen a su hermana, herida en el primer combate de Shinji, al hospital de NERV.</span></li>
+        <li><strong>El Ángel</strong><span>En la prueba de activación, Bardiel, el decimotercer Ángel, toma el control del Eva-03 con Toji dentro. Para NERV, la unidad pasa a ser un enemigo.</span></li>
+        <li><strong>Dummy Plug</strong><span>Shinji no quiere luchar contra un Eva con un amigo dentro. Gendo activa el Dummy Plug, un piloto automático, y el Eva-01 despedaza al Eva-03 mientras Shinji mira sin poder hacer nada.</span></li>
       </ol>
       <div class="cols stagger">
         <div class="block">
-          <h4 class="h-m">108 empresas como fachada</h4>
-          <p>El Instituto Marduk supuestamente selecciona a los pilotos a través de 108 empresas. Kaji descubre que todas son ficticias: es NERV quien elige a los niños en secreto.</p>
+          <h4 class="h-m">Una selección trucada</h4>
+          <p>En teoría, el Instituto Marduk elige a los pilotos a través de 108 empresas. Kaji descubre que todas son falsas: es NERV quien decide, en secreto.</p>
         </div>
         <div class="block">
-          <h4 class="h-m">Engañado e impotente</h4>
-          <p>Toji sobrevive, pero pierde una pierna. Shinji ha visto cómo el sistema anula su voluntad. Amenaza con destruir NERV y su relación con su padre se rompe todavía más.</p>
+          <h4 class="h-m">Lo que le queda a Shinji</h4>
+          <p>Toji sobrevive, pero pierde una pierna. Shinji ha visto cómo le quitaban el control de su propio Eva. Amenaza con destruir NERV, y lo poco que había con su padre se rompe.</p>
         </div>
       </div>
     </div>
   </div>
 
-  <div class="sec t-lav" id="zeruel">
+  <div class="sec t-lav" id="zeruel" data-toc="Zeruel">
     <div class="wrap">
       <div class="sec__head reveal">
         <p class="kicker">Zeruel / Episodios 19–20</p>
         <h3 class="h-xl">El Eva-01 despierta</h3>
-        <p class="lead">Contra Zeruel, el Eva-01 se queda sin energía, se reactiva solo y devora el Motor S² del Ángel. Con él ya no depende del cable, y SEELE lo ve como una amenaza a su control.</p>
-
+        <p class="lead">Contra Zeruel, el Eva-01 se queda sin batería, vuelve a arrancar solo y se come el Motor S² del Ángel. Desde entonces no necesita cable, y SEELE empieza a ponerse nerviosa.</p>
       </div>
       <div class="bigstat reveal">
         <div class="bigstat__num" data-count="400" data-suffix="%">0%</div>
-        <p>La sincronización de Shinji tras el combate. Su cuerpo se disuelve en el LCL de la cápsula y NERV tarda un mes en recuperarlo.</p>
+        <p>La sincronización de Shinji después del combate. Su cuerpo se disuelve dentro de la cápsula y NERV tarda un mes en recuperarlo.</p>
       </div>
       <div class="cols stagger">
         <div class="block">
           <h4 class="h-m">Shinji dentro del Eva</h4>
-          <p>Disuelto en la unidad, Shinji percibe la presencia de su madre. Es la primera vez que la serie muestra lo que significa fundirse con otro ser, un anticipo de la Complementación.</p>
+          <p>Mientras está disuelto, Shinji siente a su madre. Es la primera vez que la serie enseña qué significa fundirse con otro ser: un adelanto de la Complementación.</p>
         </div>
         <div class="block">
           <h4 class="h-m">La muerte de Kaji</h4>
-          <p>Poco después, Kaji libera a Fuyutsuki, retenido por SEELE, y es asesinado. Deja a Misato un mensaje y la información que ha reunido sobre la verdad de NERV.</p>
+          <p>Poco después, Kaji libera a Fuyutsuki, al que SEELE tenía retenido, y lo asesinan. A Misato le deja un mensaje y todo lo que había averiguado sobre NERV.</p>
         </div>
       </div>
     </div>
   </div>
 
-  <div class="sec" id="fracturas">
+  <div class="sec" id="fracturas" data-toc="Tres fracturas">
     <div class="wrap">
       <div class="sec__head reveal">
         <p class="kicker">Episodios 22–24</p>
         <h3 class="h-xl">Tres Ángeles, tres fracturas</h3>
-        <p class="lead">Los últimos Ángeles no destruyen ciudades: atacan a los pilotos por dentro.</p>
+        <p class="lead">Los últimos Ángeles ya no destruyen ciudades: van directamente a por los pilotos, por dentro.</p>
       </div>
       <div class="triptych stagger">
-        <div class="tri" style="--c:var(--red)"><div class="tri__who">Asuka</div><p class="kicker">Arael · ep. 22</p><p>El ataque mental la obliga a revivir el suicidio de su madre y destruye su capacidad de sincronizar.</p></div>
-        <div class="tri" style="--c:var(--lime)"><div class="tri__who">Rei II</div><p class="kicker">Armisael · ep. 23</p><p>El contacto la confronta con su soledad. Se sacrifica y autodestruye el Eva-00 para proteger a Shinji.</p></div>
-        <div class="tri" style="--c:var(--lavender)"><div class="tri__who">Shinji</div><p class="kicker">Tabris · ep. 24</p><p>Kaworu le ofrece aceptación. Tener que matarlo destruye el vínculo en el que había encontrado alivio.</p></div>
+        <div class="tri" style="--c:var(--red)"><div class="tri__who">Asuka</div><p class="kicker">Arael · ep. 22</p><p>Le hace revivir el suicidio de su madre y la deja sin capacidad para pilotar.</p></div>
+        <div class="tri" style="--c:var(--lime)"><div class="tri__who">Rei II</div><p class="kicker">Armisael · ep. 23</p><p>La enfrenta a su soledad. Rei se sacrifica con el Eva-00 para salvar a Shinji.</p></div>
+        <div class="tri" style="--c:var(--lavender)"><div class="tri__who">Shinji</div><p class="kicker">Tabris · ep. 24</p><p>Kaworu le da la aceptación que buscaba. Y Shinji tiene que matarlo.</p></div>
       </div>
     </div>
   </div>
 
-  <div class="sec t-red" id="arael">
+  <div class="sec t-red" id="arael" data-toc="Arael">
     <div class="wrap split">
       <div class="split__aside">
         <p class="kicker">Arael</p>
-        <h3 class="h-xl">Asuka es derrotada</h3>
-        <p class="lead">Desde la órbita, Arael penetra en la mente de Asuka y deshace su imagen de piloto autosuficiente.</p>
+        <h3 class="h-xl">Asuka se derrumba</h3>
+        <p class="lead">Desde el espacio, Arael se mete en la cabeza de Asuka y le enseña justo lo que llevaba años intentando no mirar.</p>
         <figure class="shot "><div class="shot__frame"><img src="img/07-lanza-arael.jpg" alt="El Eva-00 lanza la Lanza de Longinus bajo la lluvia" loading="lazy" decoding="async"><div class="shot__ph" aria-hidden="true"><span>Imagen 07</span><code>img/07-lanza-arael.jpg</code></div></div><figcaption>La Lanza contra Arael · ep. 22</figcaption></figure>
       </div>
       <div>
         <ol class="points">
-          <li class="reveal"><h4>El ataque</h4><p>Arael reabre el abandono emocional y el deterioro de Kyoko que Asuka llevaba años ocultando. Demuestra que su orgullo no elimina el dolor: es una defensa frente a él.</p></li>
-          <li class="reveal"><h4>La consecuencia</h4><p>Rei lanza la Lanza de Longinus desde el Eva-00 y destruye al Ángel. Asuka queda destrozada y su sincronización cae hasta impedirle pilotar. Se recuperará en The End of Evangelion, al reconocer a su madre dentro del Eva-02.</p></li>
+          <li class="reveal"><h4>El ataque</h4><p>Arael le hace revivir el abandono y la locura de su madre. Su orgullo no la protege: queda claro que era solo una coraza para no sentir el dolor.</p></li>
+          <li class="reveal"><h4>Después</h4><p>Rei lanza la Lanza de Longinus desde el Eva-00 y acaba con el Ángel. Asuka queda rota, y su sincronización cae tanto que ya no puede pilotar. No se recuperará hasta la película.</p></li>
         </ol>
         <aside class="note reveal">
-          <span class="note__label">¿Por qué usa Rei la Lanza?</span>
-          <p>Arael ataca desde el espacio, fuera del alcance de cualquier arma convencional. La Lanza es lo único capaz de llegar hasta él y atravesar su Campo AT. Tras destruirlo, queda atrapada en la órbita lunar.</p>
-          <p>Gendo aprovecha la emergencia para deshacerse de ella: SEELE la necesita para su ritual, porque es la herramienta capaz de someter a Lilith o al Eva-01. Sin la Lanza, Gendo cree que podrá fusionar el embrión de Adán con Lilith a través de Rei sin interferencias. SEELE protesta y dotará a sus Evas de serie de réplicas de la Lanza.</p>
+          <span class="note__label">¿Por qué la Lanza?</span>
+          <p>Arael está en órbita, fuera del alcance de cualquier arma normal. La Lanza es lo único que llega hasta allí y atraviesa su Campo AT. Tras destruirlo, se queda atrapada cerca de la Luna.</p>
+          <p>A Gendo le viene perfecto: SEELE necesita la Lanza para su ritual, y sin ella él tiene vía libre para su propio plan con Rei. SEELE protesta y, para compensar, equipará a sus Evas con réplicas.</p>
         </aside>
       </div>
     </div>
   </div>
 
-  <div class="moons" id="armisael">
+  <div class="moons" id="armisael" data-toc="Rei II y Rei III">
     <div class="moon moon--black t-lime reveal-l" style="border-left:0">
       <p class="kicker">Armisael</p>
       <h3 style="font-size:clamp(2.5rem,6vw,4.5rem)">Rei II se sacrifica</h3>
-      <p>Armisael se fusiona con el Eva-00 y explora la mente de Rei. Por primera vez siente emociones que no sabe nombrar y llora sin entender por qué. Cuando el Ángel intenta invadir también el Eva-01, Rei autodestruye su unidad y muere con ella.</p>
-      <p>Para Shinji es la pérdida de alguien que lo protegía, y la llegada de otro cuerpo no borra ese acto.</p>
+      <p>Armisael se fusiona con el Eva-00 y se mete en la mente de Rei. Por primera vez siente cosas que no sabe nombrar y llora sin entender por qué. Cuando el Ángel va a por el Eva-01, Rei hace explotar su unidad y muere con ella.</p>
+      <p>Para Shinji es perder a alguien que lo protegía. Que luego aparezca otro cuerpo no cambia lo que ella hizo.</p>
     </div>
     <div class="moon moon--white t-lime reveal-r" id="rei-iii">
       <p class="kicker">Rei III / Los clones</p>
-      <h3 style="font-size:clamp(2.5rem,6vw,4.5rem)">El reemplazo no restaura la relación</h3>
-      <p>Un nuevo cuerpo recibe el alma de Lilith. Rei III no conserva el vínculo de Rei II: dice que probablemente sea «la tercera» y llora mientras intenta romper las gafas de Gendo que guardaba su predecesora.</p>
-      <p>Ritsuko lleva a Shinji y Misato al tanque donde flotan los cuerpos vacíos de Rei y los destruye, movida por el desamor, los celos y la conciencia de haber sido utilizada, como su madre.</p>
+      <h3 style="font-size:clamp(2.5rem,6vw,4.5rem)">No es la misma Rei</h3>
+      <p>Un nuevo cuerpo recibe el alma de Lilith. Rei III no recuerda lo que sentía Rei II: le dice a Shinji que probablemente sea «la tercera». Más tarde llora mientras intenta romper las gafas de Gendo que guardaba la anterior.</p>
+      <p>Ritsuko lleva a Shinji y a Misato al tanque donde flotan los cuerpos de repuesto y los destruye. Lo hace por despecho, por celos y porque ha entendido que Gendo la ha usado igual que a su madre.</p>
     </div>
   </div>
 
-  <div class="sec t-red" id="kaworu">
+  <div class="sec t-red" id="kaworu" data-toc="Kaworu">
     <div class="wrap">
       <div class="sec__head sec__head--shot reveal"><div>
         <p class="kicker">Tabris / Episodio 24</p>
-        <h3 class="h-xl">Kaworu Nagisa: el último vínculo</h3>
-        <p class="lead">SEELE envía a Kaworu como Fifth Children. Bajo su apariencia humana es Tabris, el decimoséptimo Ángel, que alberga el alma de Adán. Shinji encuentra en él la aceptación que nunca había sentido.</p>
+        <h3 class="h-xl">Kaworu, el último vínculo</h3>
+        <p class="lead">SEELE envía a un nuevo piloto, Kaworu. Parece un chico más, pero es Tabris, el decimoséptimo Ángel, con el alma de Adán. Y es la primera persona que hace sentir a Shinji que lo aceptan tal como es.</p>
       </div>
         <figure class="shot "><div class="shot__frame"><img src="img/08-kaworu.jpg" alt="Primer plano de Kaworu Nagisa sonriendo" loading="lazy" decoding="async"><div class="shot__ph" aria-hidden="true"><span>Imagen 08</span><code>img/08-kaworu.jpg</code></div></div><figcaption>Kaworu Nagisa · ep. 24</figcaption></figure>
       </div>
       <div class="pair stagger">
-        <div class="t-lime"><p class="kicker">Recipiente de Lilith</p><h4>Rei III</h4><p>Terminará rechazando a Gendo.</p></div>
+        <div class="t-lime"><p class="kicker">Recipiente de Lilith</p><h4>Rei III</h4><p>Acabará dándole la espalda a Gendo.</p></div>
         <div class="t-red"><p class="kicker">Recipiente de Adán</p><h4>Kaworu</h4><p>Elegirá morir.</p></div>
       </div>
       <div class="cols stagger">
         <div class="block">
-          <h4 class="h-m">El sustituto enviado por SEELE</h4>
-          <p>Kaworu sustituye a Asuka como piloto del Eva-02, que controla a distancia, sin necesidad de entrar en la cápsula. Según los Manuscritos, el último Ángel debe aparecer y ser derrotado para que SEELE pueda iniciar su Complementación: su llegada forma parte de ese guion.</p>
-          <p>Es cariñoso, tranquilo y comprensivo. Le dice a Shinji que lo quiere. Por primera vez, la cercanía deja de parecerle una amenaza.</p>
+          <h4 class="h-m">Por qué lo envía SEELE</h4>
+          <p>Kaworu sustituye a Asuka y maneja el Eva-02 sin ni siquiera subirse a él. Según los Manuscritos, el último Ángel tiene que llegar y caer para que SEELE pueda empezar su Complementación: su visita forma parte del guion.</p>
+          <p>Es amable, tranquilo y no juzga. Le dice a Shinji que lo quiere. Por primera vez, a Shinji acercarse a alguien no le da miedo.</p>
         </div>
         <div class="block">
           <h4 class="h-m">Kaworu elige morir</h4>
-          <p>Kaworu desciende a Terminal Dogma buscando a Adán y descubre que el ser crucificado es Lilith. Entiende que no puede cumplir su destino sin acabar con la humanidad y pide a Shinji que lo mate.</p>
-          <p>Shinji duda largo rato y finalmente lo hace. Ha perdido a Rei II, ve a Asuka destruida y acaba de matar a quien le había hecho sentirse querido.</p>
+          <p>Kaworu baja a Terminal Dogma buscando a Adán y se encuentra a Lilith. Entiende que no puede cumplir su destino sin acabar con la humanidad, y le pide a Shinji que lo mate.</p>
+          <p>Shinji tarda mucho en decidirse, pero lo hace. Ha perdido a Rei II, ve a Asuka destrozada y acaba de matar a la única persona que le había hecho sentirse querido.</p>
         </div>
       </div>
     </div>
   </div>
-
 </section>
 
 <!-- =====================================================================
@@ -677,174 +717,174 @@
       <div class="wrap opener__content">
         <p class="opener__label">Capítulo IV · The End of Evangelion</p>
         <h2 class="opener__title" id="t-desenlace">Desenlace</h2>
-        <p class="opener__desc">El asalto a NERV, el Tercer Impacto y la elección de Shinji, en sus dos versiones: la serie y la película.</p>
+        <p class="opener__desc">El asalto a NERV, el Tercer Impacto y la decisión de Shinji, contados en dos versiones: la de la serie y la de la película.</p>
       </div>
     </div>
   </div>
 
-  <div class="sec" id="dos-finales">
+  <div class="sec" id="dos-finales" data-toc="Dos finales">
     <div class="wrap">
       <div class="sec__head reveal">
         <p class="kicker">Antes de seguir</p>
-        <h3 class="h-xl">Serie y película: el mismo final, dos miradas</h3>
-        <p class="lead">Los episodios 25 y 26 y The End of Evangelion no son hechos consecutivos: narran el mismo desenlace desde dos perspectivas. Cada bloque de este capítulo indica a qué versión corresponde.</p>
+        <h3 class="h-xl">Un final, dos miradas</h3>
+        <p class="lead">Los episodios 25 y 26 y la película The End of Evangelion no van uno detrás del otro: cuentan el mismo final desde dos puntos de vista. En cada bloque verás una etiqueta que indica a cuál pertenece.</p>
       </div>
       <div class="pair stagger">
-        <div><p class="kicker"><span class="src src--serie">Serie</span> Interior</p><h4>Episodios 25 y 26</h4><p>La experiencia psicológica de Shinji durante la Complementación, con escasa acción exterior, condicionada también por los problemas de producción.</p></div>
-        <div><p class="kicker"><span class="src src--peli">Película</span> Exterior</p><h4>The End of Evangelion</h4><p>Los acontecimientos que llevan a la Complementación y sus consecuencias. Se suele leer como complemento, aunque algunos detalles no encajan y también puede verse como final alternativo.</p></div>
+        <div><p class="kicker"><span class="src src--serie">Serie</span> Por dentro</p><h4>Episodios 25 y 26</h4><p>Lo que pasa dentro de la cabeza de Shinji durante la Complementación. Casi no hay acción; en parte, por los problemas de presupuesto y calendario que tuvo la serie.</p></div>
+        <div><p class="kicker"><span class="src src--peli">Película</span> Por fuera</p><h4>The End of Evangelion</h4><p>Todo lo que ocurre fuera: cómo se llega a la Complementación y qué queda después. Se suele ver como complemento de la serie, aunque algunos detalles no encajan y hay quien la toma como un final alternativo.</p></div>
       </div>
     </div>
   </div>
 
-  <div class="sec t-red" id="asalto">
+  <div class="sec t-red" id="asalto" data-toc="Asalto a NERV">
     <div class="wrap split">
       <div class="split__aside">
         <p class="kicker"><span class="src src--peli">Película</span> SEELE / Ofensiva contra NERV</p>
         <h3 class="h-xl">El asalto a NERV</h3>
-        <p class="lead">Muerto el último Ángel, SEELE ya no necesita a NERV. Ordena a las Fuerzas de Autodefensa Estratégicas japonesas tomar la sede y eliminar a su personal.</p>
+        <p class="lead">Muerto el último Ángel, SEELE ya no necesita a NERV. Envía al ejército japonés a tomar la sede y acabar con todo el que esté dentro.</p>
         <figure class="shot "><div class="shot__frame"><img src="img/09-misato-ascensor.jpg" alt="Misato, herida, se apoya en Shinji ante la puerta del ascensor" loading="lazy" decoding="async"><div class="shot__ph" aria-hidden="true"><span>Imagen 09</span><code>img/09-misato-ascensor.jpg</code></div></div><figcaption>La despedida de Misato en el ascensor · The End of Evangelion</figcaption></figure>
       </div>
       <ol class="points">
-        <li class="reveal"><h4>NERV contra SEELE</h4><p>Gendo ha dejado de ser un aliado fiable: quiere dirigir la Complementación para recuperar a Yui. SEELE intenta primero hackear MAGI con cinco réplicas del sistema; Ritsuko lo impide. Después llega el asalto armado y el personal es masacrado.</p></li>
-        <li class="reveal"><h4>El punto más bajo</h4><p>Sin Eva-00, con Asuka catatónica y Shinji hundido, NERV apenas puede defenderse. La película empieza con Shinji en el hospital: le pide ayuda a Asuka y, al no obtener respuesta, se masturba ante su cuerpo inconsciente. La escena reaparecerá al final.</p></li>
-        <li class="reveal"><h4>Ritsuko</h4><p>Intenta destruir NERV con MAGI para frustrar el plan de Gendo. Casper, la parte de MAGI que conserva la personalidad de Naoko como mujer, bloquea la orden. Gendo dispara a Ritsuko.</p></li>
-        <li class="reveal"><h4>La última misión de Misato</h4><p>Esconde a Asuka dentro del Eva-02, en un lago del Geofront, y rescata a Shinji. Recibe un disparo mientras lo lleva hacia el Eva-01. En el ascensor le pide que no se rinda, le da su colgante con la cruz y lo besa, prometiendo continuar «cuando vuelva». Muere sin poder acompañarlo.</p></li>
+        <li class="reveal"><h4>NERV contra SEELE</h4><p>Gendo ya no es de fiar para SEELE: quiere la Complementación para él. Primero intentan hackear MAGI con cinco copias del sistema, y Ritsuko lo impide. Después entran los soldados y masacran al personal.</p></li>
+        <li class="reveal"><h4>El punto más bajo</h4><p>Sin Eva-00, con Asuka catatónica y Shinji hundido, NERV no tiene con qué defenderse. La película arranca con Shinji en el hospital: le pide ayuda a Asuka, que no responde, y se masturba delante de ella. Es su peor momento, y la escena volverá al final.</p></li>
+        <li class="reveal"><h4>Ritsuko</h4><p>Intenta volar NERV con MAGI para fastidiar el plan de Gendo. Casper, la parte de MAGI que guarda la personalidad de Naoko como mujer, se niega a obedecer. Gendo dispara a Ritsuko.</p></li>
+        <li class="reveal"><h4>La última misión de Misato</h4><p>Esconde a Asuka dentro del Eva-02, en un lago del Geofront, y va a buscar a Shinji. Le disparan mientras lo lleva hacia el Eva-01. En el ascensor le pide que no se rinda, le da su colgante y lo besa: «el resto, cuando vuelvas». Muere sin poder acompañarlo.</p></li>
       </ol>
     </div>
   </div>
 
-  <div class="hseq t-red" id="asuka-final" data-progress="pin" style="--n:3">
+  <div class="hseq t-red" id="asuka-final" data-progress="pin" data-toc="Asuka" style="--n:3">
     <div class="hseq__sticky">
       <div class="wrap hseq__head">
         <p class="kicker"><span class="src src--peli">Película</span> Asuka / Eva-02</p>
-        <h3 class="h-l">La madre de Asuka</h3>
+        <h3 class="h-l">Asuka encuentra a su madre</h3>
       </div>
       <div class="hseq__track">
         <div class="hseq__panel"><div class="wrap">
           <div class="hseq__step" aria-hidden="true">1</div>
-          <div><h3>Conexión recuperada</h3><p>Dentro del Eva-02, Asuka comprende que el alma de Kyoko siempre estuvo con ella. Alcanza una sincronización extraordinaria, su Campo AT se refuerza y destruye a las fuerzas que la rodean.</p></div>
+          <div><h3>Mamá estaba aquí</h3><p>Dentro del Eva-02, Asuka entiende por fin que su madre siempre ha estado con ella. Se sincroniza como nunca, su Campo AT se dispara y arrasa con todo lo que la rodea.</p></div>
         </div></div>
         <div class="hseq__panel"><div class="wrap">
           <div class="hseq__step" aria-hidden="true">2</div>
-          <div><h3>Contraataque</h3><p>Llegan los nueve Evas de producción en serie, con Motores S², Dummy Plugs basados en Kaworu y réplicas de la Lanza. Asuka los derrota, aparentemente.</p></div>
+          <div><h3>Los Evas de serie</h3><p>Llegan nueve Evas blancos de SEELE, con Motor S², pilotos automáticos basados en Kaworu y réplicas de la Lanza. Asuka los tumba a todos. O eso parece.</p></div>
         </div></div>
         <div class="hseq__panel"><div class="wrap">
           <div class="hseq__step" aria-hidden="true">3</div>
-          <div><h3>Derrota</h3><p>Su cable umbilical ha sido cortado y la batería se agota. Los Evas de serie se regeneran, la atraviesan con las lanzas y devoran la unidad. Por la sincronización, Asuka sufre las heridas en el ojo y en el brazo.</p></div>
+          <div><h3>Derrota</h3><p>Le han cortado el cable y la batería se acaba. Los Evas de serie se levantan, la atraviesan con las lanzas y devoran la unidad. Como está tan sincronizada, Asuka siente cada herida en su propio cuerpo.</p></div>
         </div></div>
       </div>
       <div class="hseq__bar" aria-hidden="true"><span></span></div>
     </div>
   </div>
 
-  <div class="sec t-lime" id="rei-elige">
+  <div class="sec t-lime" id="rei-elige" data-toc="Rei elige">
     <div class="wrap">
       <div class="sec__head sec__head--shot reveal"><div>
         <p class="kicker"><span class="src src--peli">Película</span> Rei III / Elección propia</p>
         <h3 class="h-xl">Rei elige a Shinji</h3>
-        <p class="lead">Gendo intenta unirse a Lilith a través de Rei. Ella lo rechaza, le arrebata el embrión de Adán y se funde con Lilith por voluntad propia.</p>
+        <p class="lead">Gendo intenta usar a Rei para unirse a Lilith. Ella le dice que no, le quita el embrión de Adán y se une a Lilith por decisión propia.</p>
       </div>
         <figure class="shot "><div class="shot__frame"><img src="img/10-rei-lilith.jpg" alt="Rei/Lilith con alas de luz durante el Tercer Impacto" loading="lazy" decoding="async"><div class="shot__ph" aria-hidden="true"><span>Imagen 10</span><code>img/10-rei-lilith.jpg</code></div></div><figcaption>Rei/Lilith en el Tercer Impacto · The End of Evangelion</figcaption></figure>
       </div>
       <div class="cols stagger">
         <div class="block">
           <h4 class="h-m">El plan de Gendo</h4>
-          <p>Con el embrión de Adán en la mano derecha, Gendo lleva a Rei III a Terminal Dogma. No busca crear una entidad divina bajo su mando: quiere recuperar a su esposa. Su estrategia depende de la obediencia de Rei, a la que sigue tratando como un medio.</p>
+          <p>Con el embrión de Adán en la mano, Gendo baja con Rei III a Terminal Dogma. No quiere convertirse en un dios: quiere volver a ver a su mujer. Y para eso necesita que Rei le obedezca, como siempre.</p>
         </div>
         <div class="block">
           <h4 class="h-m">Rei / Lilith</h4>
-          <p>Rei le dice que no es su muñeca, absorbe su mano y se une a Lilith afirmando que Shinji la está llamando. La entidad crece hasta un tamaño colosal con la forma de Rei, la imagen con la que el alma de Lilith se identifica.</p>
+          <p>Rei le dice que ella no es su muñeca, absorbe su mano y se funde con Lilith diciendo que Shinji la está llamando. La entidad crece hasta un tamaño gigantesco, con la cara de Rei.</p>
         </div>
       </div>
     </div>
   </div>
 
-  <div class="impact t-red" id="tercer-impacto" data-progress="pin">
+  <div class="impact t-red" id="tercer-impacto" data-progress="pin" data-toc="Tercer Impacto">
     <div class="impact__sticky">
       <div class="impact__ring" aria-hidden="true"></div>
       <div class="wrap impact__frames">
         <div class="impact__frame">
-          <p class="kicker"><span class="src src--peli">Película</span> Instrumentalización / Tercer Impacto</p>
+          <p class="kicker"><span class="src src--peli">Película</span> Tercer Impacto</p>
           <h3>El Eva-01, Árbol de la Vida</h3>
-          <p>Los Evas de serie elevan al Eva-01 y lo crucifican con sus lanzas; la Lanza original regresa de la Luna y completa el ritual. El Eva-01, con Shinji dentro, se convierte en el recipiente de SEELE: será Shinji quien decida la forma de la Complementación.</p>
+          <p>Los Evas de serie levantan al Eva-01 y lo clavan con sus lanzas. La Lanza original vuelve de la Luna para completar el ritual. Shinji está dentro, y será él quien decida qué forma toma la Complementación.</p>
         </div>
         <div class="impact__frame">
           <p class="kicker">Anticampo AT</p>
-          <h3>Una disolución planetaria</h3>
-          <p>Ante el horror, Shinji grita y la entidad adopta el rostro de Kaworu para calmarlo. Deja de resistirse. Rei/Lilith libera un anticampo AT global, la Luna Negra emerge y las personas se disuelven en LCL al ver a quien más desean.</p>
+          <h3>Todos se deshacen</h3>
+          <p>Shinji grita aterrado, y la entidad le muestra la cara de Kaworu para calmarlo. Deja de resistirse. Rei/Lilith libera un anticampo AT en todo el planeta y cada persona se convierte en LCL al ver a quien más desea.</p>
         </div>
         <div class="impact__frame">
           <p class="kicker">Sin secretos ni distancias</p>
           <h3>Un solo ser</h3>
-          <p>Sin Campos AT no hay fronteras. Pensamientos, recuerdos y sentimientos forman una conciencia común: Shinji vive las experiencias de Asuka, Rei o Misato en lugar de conocerlas desde fuera. Ya no hay que interpretar al otro.</p>
+          <p>Ya no hay fronteras. Pensamientos, recuerdos y sentimientos se mezclan: Shinji vive desde dentro lo que sienten Asuka, Rei o Misato. Ya no hace falta adivinar qué piensa el otro.</p>
         </div>
         <div class="impact__frame">
           <p class="kicker">La promesa y el precio</p>
-          <h3>Acabar con la soledad. Perder el yo.</h3>
-          <p>La unión elimina también lo que permite a cada persona ser distinta. Si no hay un yo y un otro, tampoco hay relación entre dos voluntades. La ausencia de rechazo no equivale a una vida plena.</p>
+          <h3>Sin soledad. Sin yo.</h3>
+          <p>El problema es que, al borrar las fronteras, también desaparece lo que hace a cada uno distinto. Si no hay un yo y un tú, tampoco hay relación posible. Nadie te rechaza, pero tampoco te quiere nadie.</p>
         </div>
       </div>
     </div>
   </div>
 
-  <div class="sec t-lav" id="ep-25-26">
+  <div class="sec t-lav" id="ep-25-26" data-toc="Ep. 25 y 26">
     <div class="wrap split">
       <div class="split__aside">
         <p class="kicker"><span class="src src--serie">Serie</span> Episodios 25 y 26</p>
-        <h3 class="h-xl">La Complementación vista desde dentro</h3>
-        <p class="lead">La serie no muestra el asalto ni el ritual: entra directamente en la mente de Shinji mientras la Complementación ocurre.</p>
+        <h3 class="h-xl">La Complementación por dentro</h3>
+        <p class="lead">La serie no enseña el asalto ni el ritual. Se mete directamente en la cabeza de Shinji mientras todo ocurre.</p>
         <figure class="shot "><div class="shot__frame"><img src="img/11-felicidades.jpg" alt="Los personajes felicitan a Shinji al final del episodio 26" loading="lazy" decoding="async"><div class="shot__ph" aria-hidden="true"><span>Imagen 11</span><code>img/11-felicidades.jpg</code></div></div><figcaption>«Felicidades» · ep. 26</figcaption></figure>
       </div>
       <ol class="points">
-        <li class="reveal"><h4>Un interrogatorio</h4><p>Shinji, Asuka, Misato y Rei se enfrentan a preguntas sobre por qué hacen lo que hacen. Shinji admite que pilota para que lo quieran y que, sin el Eva, cree que no vale nada.</p></li>
-        <li class="reveal"><h4>Libertad sin límites</h4><p>Shinji imagina un espacio sin nada: total libertad, pero sin forma. Al trazar una línea aparece un suelo sobre el que caminar. Los límites, también los que imponen los demás, son lo que le permite existir.</p></li>
-        <li class="reveal"><h4>Otro Shinji posible</h4><p>Aparece un mundo alternativo, una comedia escolar, en el que nunca hubo Evas: Asuka es su amiga de la infancia, Rei una alumna nueva y Misato su profesora. Shinji descubre que podría ser otra persona y que su forma de verse a sí mismo no es la única.</p></li>
-        <li class="reveal"><h4>«Felicidades»</h4><p>Shinji acepta que puede quererse y quedarse en el mundo. Todos los personajes lo rodean y lo felicitan, y él les da las gracias. La serie termina ahí, sin mostrar qué ocurre fuera.</p></li>
+        <li class="reveal"><h4>Preguntas incómodas</h4><p>Shinji, Asuka, Misato y Rei tienen que responder por qué hacen lo que hacen. Shinji acaba admitiendo que pilota para que lo quieran, y que sin el Eva siente que no vale nada.</p></li>
+        <li class="reveal"><h4>Libertad sin límites</h4><p>Shinji imagina un espacio vacío: total libertad, pero nada a lo que agarrarse. Cuando aparece una línea, aparece un suelo. Los límites, también los que ponen los demás, son lo que le permite existir.</p></li>
+        <li class="reveal"><h4>Otro Shinji posible</h4><p>De repente aparece otra vida: una comedia de instituto sin Evas, con Asuka de amiga de la infancia, Rei de alumna nueva y Misato de profesora. Shinji descubre que podría ser otra persona, y que su forma de verse no es la única.</p></li>
+        <li class="reveal"><h4>«Felicidades»</h4><p>Shinji acepta que puede quererse y seguir viviendo. Todos lo rodean y le aplauden, y él les da las gracias. La serie acaba ahí, sin enseñar qué pasa fuera.</p></li>
       </ol>
     </div>
   </div>
 
-  <div class="sec t-lav" id="yo-otros" style="background:var(--lcl)">
+  <div class="sec t-lav" id="yo-otros" style="background:var(--lcl)" data-toc="Existir">
     <div class="wrap split">
       <div class="split__aside">
         <p class="kicker"><span class="src src--ambas">Serie y película</span> Yo / Los otros</p>
-        <h3 class="h-xl">Existir implica dolor</h3>
-        <p class="lead">En la serie, los episodios 25 y 26 exploran el mundo interior de Shinji hasta que acepta su existencia y recibe la felicitación de todos. En la película, esa misma aceptación lo lleva a rechazar la Complementación.</p>
+        <h3 class="h-xl">Existir duele, y merece la pena</h3>
+        <p class="lead">En las dos versiones, Shinji llega a la misma conclusión: prefiere un mundo con otras personas, aunque le hagan daño, a uno donde no queda nadie.</p>
       </div>
       <ol class="points">
-        <li class="reveal"><h4>Shinji</h4><p style="color:var(--text)">Comprende que cada persona percibe el mundo de forma distinta. La imagen que tenemos del otro está teñida de miedos y expectativas. También puede cambiar la imagen que tiene de sí mismo: no está obligado a ser quien los demás esperan.</p></li>
-        <li class="reveal"><h4>El dolor forma parte de la vida</h4><p style="color:var(--text)">El amor necesita individuos separados: querer a alguien implica aceptar que puede pensar distinto o rechazarnos. Shinji no elige una vida perfecta, sino la posibilidad de volver a encontrarse con otros, con dolor y con afecto.</p></li>
-        <li class="reveal"><h4>El rechazo a la Complementación</h4><p style="color:var(--text)">Las almas quedan libres y cualquiera puede recuperar su forma si logra imaginarse a sí mismo y desea vivir. Recuperar la individualidad trae también la posibilidad de soledad y conflicto.</p></li>
-        <li class="reveal"><h4>Yui y Gendo</h4><p style="color:var(--text)">Yui permanece en el Eva-01, que parte hacia el espacio como testimonio eterno de que la humanidad existió. Shinji se despide de su madre y vuelve. Gendo no regresa: admite que se alejó de Shinji por miedo a herirlo y a ser herido, y es devorado por el Eva-01.</p></li>
+        <li class="reveal"><h4>Lo que entiende Shinji</h4><p style="color:var(--text)">Cada uno ve el mundo a su manera, y la imagen que tenemos de los demás está llena de miedos. También la que tiene de sí mismo. No tiene por qué ser quien los demás esperan.</p></li>
+        <li class="reveal"><h4>Querer es arriesgarse</h4><p style="color:var(--text)">Para querer a alguien hace falta que el otro sea alguien distinto, capaz de pensar diferente o incluso de rechazarte. Shinji no elige una vida perfecta: elige poder volver a encontrarse con los demás.</p></li>
+        <li class="reveal"><h4>El rechazo a la Complementación</h4><p style="color:var(--text)">Las almas quedan libres. Quien sea capaz de imaginarse a sí mismo y quiera vivir, puede recuperar su cuerpo. Eso trae de vuelta la soledad y los conflictos, pero también todo lo demás.</p></li>
+        <li class="reveal"><h4>Yui y Gendo</h4><p style="color:var(--text)">Yui se queda en el Eva-01, que parte hacia el espacio como prueba eterna de que la humanidad existió. Shinji se despide de ella. Gendo no vuelve: reconoce que se alejó de su hijo por miedo a hacerle daño y a que se lo hicieran a él, y el Eva-01 lo devora.</p></li>
       </ol>
     </div>
   </div>
 
-  <div class="beach" id="playa">
+  <div class="beach" id="playa" data-toc="La playa">
     <div class="wrap">
       <div class="reveal">
         <p class="kicker"><span class="src src--peli">Película</span> La playa / Shinji y Asuka</p>
-        <h3 class="h-xl" style="max-width:18ch">Volver no elimina el conflicto</h3>
-        <p class="lead" style="margin-top:20px">Shinji despierta en una playa con Asuka a su lado. La estrangula; ella le acaricia el rostro. Él se detiene y llora.</p>
+        <h3 class="h-xl" style="max-width:18ch">Volver no lo arregla todo</h3>
+        <p class="lead" style="margin-top:20px">Shinji despierta en una playa con Asuka a su lado. Empieza a estrangularla. Ella le acaricia la cara. Él para y se echa a llorar.</p>
         <figure class="shot shot--wide"><div class="shot__frame"><img src="img/12-playa.jpg" alt="Shinji de pie y Asuka tendida en la playa, con la cabeza rota de Lilith en el mar de LCL" loading="lazy" decoding="async"><div class="shot__ph" aria-hidden="true"><span>Imagen 12</span><code>img/12-playa.jpg</code></div></div><figcaption>La playa, con los restos de Lilith al fondo · The End of Evangelion</figcaption></figure>
       </div>
-      <div class="cols stagger" style="margin:48px 0 120px">
+      <div class="cols stagger" style="margin:40px 0 80px">
         <div class="block">
-          <h4 class="h-m">La playa</h4>
-          <p>La escena repite una de sus visiones durante la Complementación. Puede leerse como su percepción de Asuka: fría, distante e incapaz de comprenderlo. Volver al cuerpo no borra los miedos ni las proyecciones.</p>
+          <h4 class="h-m">¿Por qué la estrangula?</h4>
+          <p>Repite algo que ya hizo en una de sus visiones durante la Complementación. Se puede leer como la imagen que tiene de Asuka: fría, distante, alguien que nunca lo entenderá. Volver a tener cuerpo no borra de golpe esos miedos.</p>
         </div>
         <div class="block">
-          <h4 class="h-m">La caricia</h4>
-          <p>La ternura de Asuka rompe esa imagen de rechazo. No es una comprensión total dentro de una conciencia compartida, sino un gesto inesperado de otra persona con voluntad propia. El afecto no resuelve lo ocurrido, pero muestra que el otro no se reduce a nuestros temores.</p>
+          <h4 class="h-m">¿Por qué para?</h4>
+          <p>Porque Asuka hace algo que él no esperaba: le acaricia. No es entenderse del todo, como en la Complementación, sino un gesto de otra persona que decide por sí misma. No lo arregla todo, pero le demuestra que los demás no son solo lo que él teme.</p>
         </div>
       </div>
 
       <div id="kimochi-warui" class="reveal t-red">
-        <p class="kicker"><span class="src src--peli">Película</span> Última línea de la película</p>
+        <p class="kicker">La última frase de la película</p>
         <p class="kw" lang="ja-Latn">Kimochi<span>warui</span></p>
         <div class="cols">
-          <p class="lead">Puede traducirse como «Qué asco» o «Me da asco».</p>
-          <p>La reacción puede relacionarse con la escena del hospital y con todo lo que ambos han visto del otro durante la Complementación. La frase y la caricia conviven. Volver a existir como individuos no significa comprenderse por completo ni haber reparado el daño. Significa poder intentarlo.</p>
+          <p class="lead">Se puede traducir como «Qué asco» o «Me das asco».</p>
+          <p>Puede tener que ver con la escena del hospital y con todo lo que se han visto el uno al otro durante la Complementación. La caricia y la frase conviven, porque los sentimientos también pueden ser contradictorios. Volver a ser personas separadas no significa entenderse ni haber sanado. Significa poder intentarlo.</p>
         </div>
       </div>
     </div>
@@ -856,7 +896,7 @@
   <div class="wrap reveal">
     <p class="kicker">Cierre / Una nueva oportunidad</p>
     <h2 class="closing__title" id="t-cierre">Merece la pena vivir…<span>¿incluso si duele?</span></h2>
-    <p>La conclusión de Evangelion no es que vivir sea fácil, sino que merece la pena vivir incluso cuando implica dolor, incertidumbre y la posibilidad de ser rechazado.</p>
+    <p>Evangelion no dice que vivir sea fácil. Dice que merece la pena aunque duela, aunque no sepamos qué va a pasar y aunque alguien pueda rechazarnos.</p>
   </div>
 </section>
 
@@ -924,28 +964,32 @@
     </div>
 
     <div class="tabpanel" id="panel-ang" role="tabpanel" aria-labelledby="tab-ang" hidden>
+      <aside class="note" style="margin:0 0 32px">
+        <span class="note__label">Sobre la simbología</span>
+        Los nombres de los Ángeles vienen de la angelología judía, cristiana e islámica. A veces encajan de maravilla con lo que hace el Ángel; otras, no tanto. Miembros del equipo de la serie han reconocido que muchos símbolos religiosos se eligieron porque quedaban bien y sonaban exóticos, no por un significado profundo. Tómalo como una curiosidad, no como una clave oculta.
+      </aside>
       <div class="table-wrap">
-        <table>
-          <thead><tr><th>Nº</th><th>Nombre</th><th>Aparición</th><th>Nota</th></tr></thead>
+        <table class="angels">
+          <thead><tr><th>Nº</th><th>Nombre</th><th>Aparición</th><th>Qué pasa</th><th>Simbología</th></tr></thead>
           <tbody>
-            <tr><td>01</td><td><strong>Adán</strong></td><td>Origen</td><td>Semilla de la que descienden los Ángeles.</td></tr>
-            <tr><td>02</td><td><strong>Lilith</strong></td><td>Origen</td><td>Semilla de la humanidad; crucificada en Terminal Dogma.</td></tr>
-            <tr><td>03</td><td><strong>Sachiel</strong></td><td>Ep. 1–2</td><td>Primer combate de Shinji.</td></tr>
-            <tr><td>04</td><td><strong>Shamshel</strong></td><td>Ep. 3</td><td>Toji y Kensuke dentro de la cabina.</td></tr>
-            <tr><td>05</td><td><strong>Ramiel</strong></td><td>Ep. 5–6</td><td>Operación Yashima; primer acercamiento de Shinji a Rei.</td></tr>
-            <tr><td>06</td><td><strong>Gaghiel</strong></td><td>Ep. 8</td><td>Llegada de Asuka.</td></tr>
-            <tr><td>07</td><td><strong>Israfel</strong></td><td>Ep. 9</td><td>Shinji y Asuka sincronizan sus ataques.</td></tr>
-            <tr><td>08</td><td><strong>Sandalphon</strong></td><td>Ep. 10</td><td>Hallado en estado embrionario en un volcán.</td></tr>
-            <tr><td>09</td><td><strong>Matarael</strong></td><td>Ep. 11</td><td>Ataca durante un apagón en NERV.</td></tr>
-            <tr><td>10</td><td><strong>Sahaquiel</strong></td><td>Ep. 12</td><td>Cae desde la órbita.</td></tr>
-            <tr><td>11</td><td><strong>Ireul</strong></td><td>Ep. 13</td><td>Infecta MAGI.</td></tr>
-            <tr><td>12</td><td><strong>Leliel</strong></td><td>Ep. 16</td><td>Atrapa al Eva-01 en un Mar de Dirac.</td></tr>
-            <tr><td>13</td><td><strong>Bardiel</strong></td><td>Ep. 18</td><td>Infecta el Eva-03 con Toji dentro.</td></tr>
-            <tr><td>14</td><td><strong>Zeruel</strong></td><td>Ep. 19</td><td>El Eva-01 devora su Motor S².</td></tr>
-            <tr><td>15</td><td><strong>Arael</strong></td><td>Ep. 22</td><td>Ataque mental a Asuka.</td></tr>
-            <tr><td>16</td><td><strong>Armisael</strong></td><td>Ep. 23</td><td>Sacrificio de Rei II.</td></tr>
-            <tr><td>17</td><td><strong>Tabris</strong></td><td>Ep. 24</td><td>Kaworu Nagisa.</td></tr>
-            <tr><td>18</td><td><strong>Lilin</strong></td><td>—</td><td>La humanidad.</td></tr>
+            <tr><td>01</td><td><strong>Adán</strong></td><td>Origen</td><td>Semilla de la que descienden los Ángeles.</td><td>En hebreo, «hombre» o «humanidad», y también «tierra». El primer ser.</td></tr>
+            <tr><td>02</td><td><strong>Lilith</strong></td><td>Origen</td><td>Semilla de la humanidad; crucificada en Terminal Dogma.</td><td>En la tradición judía, la primera mujer de Adán, que lo abandonó y se convirtió en madre de demonios.</td></tr>
+            <tr><td>03</td><td><strong>Sachiel</strong></td><td>Ep. 1–2</td><td>Primer combate de Shinji.</td><td>Ángel del agua. Sale del mar para atacar la ciudad.</td></tr>
+            <tr><td>04</td><td><strong>Shamshel</strong></td><td>Ep. 3</td><td>Toji y Kensuke acaban dentro de la cabina.</td><td>Ángel del día. Ataca a plena luz.</td></tr>
+            <tr><td>05</td><td><strong>Ramiel</strong></td><td>Ep. 5–6</td><td>Operación Yashima; Rei sonríe por primera vez.</td><td>Ángel del trueno. Dispara un rayo de energía devastador.</td></tr>
+            <tr><td>06</td><td><strong>Gaghiel</strong></td><td>Ep. 8</td><td>Llegada de Asuka.</td><td>Ángel de los peces. Ataca en el mar y tiene forma de pez gigante.</td></tr>
+            <tr><td>07</td><td><strong>Israfel</strong></td><td>Ep. 9</td><td>Shinji y Asuka tienen que moverse a la vez.</td><td>Ángel de la música en la tradición islámica. Se le vence con una coreografía al ritmo de la música.</td></tr>
+            <tr><td>08</td><td><strong>Sandalphon</strong></td><td>Ep. 10</td><td>Hallado como embrión dentro de un volcán.</td><td>Protector de los no nacidos. Aparece en estado embrionario.</td></tr>
+            <tr><td>09</td><td><strong>Matarael</strong></td><td>Ep. 11</td><td>Ataca durante un apagón en NERV.</td><td>Ángel de la lluvia. Deja caer un ácido como si lloviera.</td></tr>
+            <tr><td>10</td><td><strong>Sahaquiel</strong></td><td>Ep. 12</td><td>Cae desde la órbita.</td><td>Ángel del cielo. Se lanza contra la Tierra desde el espacio.</td></tr>
+            <tr><td>11</td><td><strong>Ireul</strong></td><td>Ep. 13</td><td>Infecta MAGI.</td><td>Asociado al miedo. Un Ángel microscópico, invisible, que se cuela en el sistema.</td></tr>
+            <tr><td>12</td><td><strong>Leliel</strong></td><td>Ep. 16</td><td>Atrapa al Eva-01 en un Mar de Dirac.</td><td>Ángel de la noche. Es una sombra que se traga lo que toca.</td></tr>
+            <tr><td>13</td><td><strong>Bardiel</strong></td><td>Ep. 18</td><td>Infecta el Eva-03 con Toji dentro.</td><td>Ángel del granizo. La relación con su papel es poco clara.</td></tr>
+            <tr><td>14</td><td><strong>Zeruel</strong></td><td>Ep. 19</td><td>El Eva-01 devora su Motor S².</td><td>«Brazo» o «fuerza de Dios». Es el Ángel más poderoso en combate.</td></tr>
+            <tr><td>15</td><td><strong>Arael</strong></td><td>Ep. 22</td><td>Ataque mental a Asuka.</td><td>Ángel de los pájaros. Tiene forma de ave de luz suspendida en el cielo.</td></tr>
+            <tr><td>16</td><td><strong>Armisael</strong></td><td>Ep. 23</td><td>Sacrificio de Rei II.</td><td>Ángel del vientre materno. Se funde con Rei y la enfrenta a lo que siente.</td></tr>
+            <tr><td>17</td><td><strong>Tabris</strong></td><td>Ep. 24</td><td>Kaworu Nagisa.</td><td>Ángel del libre albedrío. Kaworu elige su propia muerte.</td></tr>
+            <tr><td>18</td><td><strong>Lilin</strong></td><td>—</td><td>La humanidad.</td><td>En la tradición judía, los hijos de Lilith.</td></tr>
           </tbody>
         </table>
       </div>
@@ -968,8 +1012,6 @@
   </div>
 </section>
 
-
-
 </main>
 
 <footer class="footer mono">
@@ -981,6 +1023,6 @@
 
 <button class="top-btn" type="button" aria-label="Volver arriba">↑</button>
 
-<script src="js/main.js?v=8"></script>
+<script src="js/main.js?v=9"></script>
 </body>
 </html>

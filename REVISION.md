@@ -71,6 +71,16 @@ Cambios aplicados al pasar las 61 diapositivas a la web. Sirve como lista de tar
 - **Rebuild:** la portada aclara que la web no cubre las películas *Rebuild of Evangelion* (2007–2021).
 - **Eva-00:** se mantiene sin asignar a Adán ni a Lilith; la obra no lo aclara y las fuentes complementarias se contradicen.
 
-## 6. Sugerencias no aplicadas
+## 6. Tercera revisión (lectura y comprensión)
+
+- **Tono:** todo el texto reescrito en un registro más cercano y natural, sin lirismo, y algo más corto.
+- **Personajes:** nueva sección «Quién es quién» al principio, agrupada por color.
+- **Definiciones emergentes:** términos como LCL, Campo AT o Dummy Plug muestran su definición del glosario al pasar el ratón o tocar (la primera vez que aparecen en cada bloque).
+- **Índice lateral:** en pantallas de 1400 px o más, lista de secciones del capítulo actual.
+- **Ángeles:** nueva columna de simbología, con un aviso de que muchos nombres se eligieron por estética.
+- **Imagen 02:** el pie pasa a «Misato y Shinji ante Lilith en Terminal Dogma».
+- **Compactación:** menos espacio entre secciones y recorridos de scroll más cortos (un 10–15 % menos de página).
+
+## 7. Sugerencias no aplicadas
 
 - **Kaji y Misato** merecen una sección propia si quieres más peso emocional; ahora aparecen de forma secundaria.

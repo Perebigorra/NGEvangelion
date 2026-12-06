@@ -209,4 +209,128 @@
       if (empty) empty.hidden = visible > 0;
     });
   }
+
+  // ---------------------------------------------------------------------
+  // 8. Definiciones al pasar el ratón o tocar (a partir del glosario)
+  // ---------------------------------------------------------------------
+  (function terms() {
+    const defs = {};
+    $$(".glossary dl > div").forEach((d) => {
+      const dt = $("dt", d), dd = $("dd", d);
+      if (dt && dd) defs[dt.textContent.trim().toLowerCase()] = dd.textContent.trim();
+    });
+    // término visible -> clave del glosario
+    const map = {
+      "lcl": "lcl", "campo at": "campo at", "campos at": "campo at", "anticampo at": "anticampo at",
+      "lanza de longinus": "lanza de longinus", "motor s²": "motor s²", "entry plug": "entry plug",
+      "dummy plug": "dummy plug", "berserk": "berserk", "gehirn": "gehirn", "instituto marduk": "instituto marduk",
+      "magi": "magi", "geofront": "geofront", "terminal dogma": "terminal dogma", "lilin": "lilin",
+      "luna negra": "luna negra", "luna blanca": "luna blanca", "complementación": "complementación"
+    };
+    const keys = Object.keys(map).filter((k) => defs[map[k]]).sort((a, b) => b.length - a.length);
+    if (!keys.length) return;
+    const esc = (k) => k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const re = new RegExp("(?<![\\p{L}\\p{N}])(" + keys.map(esc).join("|") + ")(?![\\p{L}\\p{N}])", "iu");
+    const skip = "h1,h2,h3,h4,.kicker,figcaption,.glossary,table,nav,.tabs,.hero,.statement,.opener,dfn,a,button,.legend,.cast,.tl__mark,.eps__n,.src,.toc,.tip,.note__label";
+    const scopeSel = ".sec,.tl__item,.hseq,.impact,.moons,.beach,.closing";
+    const used = new Map();
+    const walker = document.createTreeWalker($("main"), NodeFilter.SHOW_TEXT, {
+      acceptNode: (n) => (!n.nodeValue.trim() || n.parentElement.closest(skip)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+    });
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach((node) => {
+      const scope = node.parentElement.closest(scopeSel) || document.body;
+      if (!used.has(scope)) used.set(scope, new Set());
+      const seen = used.get(scope);
+      let cur = node;
+      let guard = 0;
+      while (cur && guard++ < 6) {
+        const m = re.exec(cur.nodeValue);
+        if (!m) break;
+        const key = map[m[1].toLowerCase()];
+        if (seen.has(key)) {
+          // ya definido en este bloque: seguir buscando después
+          const rest = cur.splitText(m.index + m[1].length);
+          cur = rest; continue;
+        }
+        seen.add(key);
+        const after = cur.splitText(m.index);
+        const rest = after.splitText(m[1].length);
+        const dfn = document.createElement("dfn");
+        dfn.className = "term"; dfn.tabIndex = 0;
+        dfn.dataset.def = defs[key];
+        dfn.setAttribute("aria-describedby", "tip");
+        dfn.textContent = after.nodeValue;
+        after.replaceWith(dfn);
+        cur = rest;
+      }
+    });
+
+    const tip = $("#tip");
+    let current = null;
+    function show(el) {
+      current = el;
+      tip.innerHTML = "<strong>" + el.textContent + "</strong>" + el.dataset.def;
+      tip.hidden = false;
+      const r = el.getBoundingClientRect();
+      const w = tip.offsetWidth, h = tip.offsetHeight;
+      let x = Math.min(Math.max(12, r.left + r.width / 2 - w / 2), window.innerWidth - w - 12);
+      let y = r.top - h - 10;
+      if (y < 64) y = r.bottom + 10;
+      tip.style.transform = `translate(${Math.round(x)}px, ${Math.round(y)}px)`;
+    }
+    function hide() { tip.hidden = true; current = null; }
+    document.addEventListener("mouseover", (e) => { const t = e.target.closest(".term"); if (t) show(t); });
+    document.addEventListener("mouseout", (e) => { if (e.target.closest(".term")) hide(); });
+    document.addEventListener("focusin", (e) => { const t = e.target.closest(".term"); if (t) show(t); });
+    document.addEventListener("focusout", (e) => { if (e.target.closest(".term")) hide(); });
+    document.addEventListener("click", (e) => {
+      const t = e.target.closest(".term");
+      if (t) { current === t ? hide() : show(t); } else if (current) hide();
+    });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") hide(); });
+    window.addEventListener("scroll", () => { if (current) hide(); }, { passive: true });
+  })();
+
+  // ---------------------------------------------------------------------
+  // 9. Índice lateral del capítulo actual (escritorio ancho)
+  // ---------------------------------------------------------------------
+  (function toc() {
+    const box = $(".toc"), list = $(".toc__list");
+    if (!box || !list || !("IntersectionObserver" in window)) return;
+    const chaps = ["#origen", "#objetivos", "#conflicto", "#desenlace"].map((id) => $(id)).filter(Boolean);
+    let active = null;
+    function build(ch) {
+      if (ch === active) return;
+      active = ch;
+      list.innerHTML = "";
+      if (!ch) { box.classList.remove("is-on"); return; }
+      $$("[data-toc]", ch).forEach((sec) => {
+        const li = document.createElement("li");
+        const a = document.createElement("a");
+        a.href = "#" + sec.id; a.textContent = sec.dataset.toc;
+        const acc = getComputedStyle(sec).getPropertyValue("--accent").trim();
+        if (acc) li.style.setProperty("--accent", acc);
+        li.appendChild(a); list.appendChild(li);
+      });
+      box.classList.add("is-on");
+      mark();
+    }
+    function mark() {
+      if (!active) return;
+      const y = window.innerHeight * 0.35;
+      let cur = null;
+      $$("[data-toc]", active).forEach((sec) => { if (sec.getBoundingClientRect().top <= y) cur = sec; });
+      $$("a", list).forEach((a) => a.classList.toggle("is-current", cur && a.getAttribute("href") === "#" + cur.id));
+    }
+    function check() {
+      const y = window.innerHeight * 0.5;
+      const ch = chaps.find((c) => { const r = c.getBoundingClientRect(); return r.top <= y && r.bottom >= y; }) || null;
+      build(ch); mark();
+    }
+    let t = false;
+    window.addEventListener("scroll", () => { if (!t) { t = true; requestAnimationFrame(() => { t = false; check(); }); } }, { passive: true });
+    check();
+  })();
 })();
