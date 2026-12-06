@@ -38,7 +38,6 @@ La web tiene 12 huecos para capturas. Mientras falte un archivo, se ve un marcad
 | `01-segundo-impacto.jpg` | El Segundo Impacto visto desde la órbita | II · Segundo Impacto |
 | `02-lilith-terminal-dogma.jpg` | Misato y Kaji ante Lilith (ep. 15) | II · Los Ángeles |
 | `03-primer-combate.jpg` | El Eva-01 contra Sachiel (ep. 1–2) | III · Shinji |
-| `03b-shamshel.jpg` | El Eva-01 contra Shamshel (ep. 3) | III · La vida en Tokio-3 |
 | `04-operacion-yashima.jpg` | Shinji y Rei antes de la Operación Yashima (ep. 6) · **panorámica** | III · La vida en Tokio-3 |
 | `05-dummy-plug.jpg` | El Eva-01 destroza el Eva-03 (ep. 18) | III · El Dummy Plug |
 | `07-lanza-arael.jpg` | El Eva-00 lanza la Lanza de Longinus (ep. 22) | III · Arael |
