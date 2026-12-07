@@ -32,14 +32,13 @@ Para colorear un bloque, añade la clase `t-red`, `t-lav` o `t-lime`; sus etique
 
 ## Imágenes
 
-La web tiene 12 huecos para capturas. Mientras falte un archivo, se ve un marcador con su nombre. Guarda cada imagen en `img/` con el nombre exacto (JPG, proporción 4:3, unos 1600 × 1200 px y menos de 300 KB). La 12 es panorámica (16:9).
+La web tiene 10 huecos para capturas. Mientras falte un archivo, se ve un marcador con su nombre. Guarda cada imagen en `img/` con el nombre exacto (JPG, proporción 4:3, unos 1600 × 1200 px y menos de 300 KB). La 12 es panorámica (16:9).
 
 | Archivo | Momento | Dónde aparece |
 |---|---|---|
 | `01-segundo-impacto.jpg` | El Segundo Impacto visto desde la órbita | II · Segundo Impacto |
 | `02-lilith-terminal-dogma.jpg` | Misato y Kaji ante Lilith (ep. 15) | II · Los Ángeles |
 | `03-primer-combate.jpg` | El Eva-01 contra Sachiel (ep. 1–2) | III · Shinji |
-| `04-operacion-yashima.jpg` | Shinji y Rei antes de la Operación Yashima (ep. 6) · **panorámica** | III · La vida en Tokio-3 |
 | `05-dummy-plug.jpg` | El Eva-01 destroza el Eva-03 (ep. 18) | III · El Dummy Plug |
 | `07-lanza-arael.jpg` | El Eva-00 lanza la Lanza de Longinus (ep. 22) | III · Arael |
 | `08-kaworu.jpg` | Kaworu Nagisa (ep. 24) | III · Kaworu |

@@ -92,6 +92,12 @@ Cambios aplicados al pasar las 61 diapositivas a la web. Sirve como lista de tar
 - **Vista previa al compartir:** etiquetas Open Graph e imagen `og-image.png` (1200 × 630).
 - **Personajes:** sin subtítulo, con un cuarto grupo (compañeros de clase: Toji, Kensuke e Hikari) y un árbol de relaciones interactivo.
 
-## 8. Sugerencias no aplicadas
+## 8. Quinta revisión (compactación)
+
+- **Eliminada «La vida en Tokio-3».** Se conservan dos datos en otras secciones: Shinji supera a Asuka en sincronización (ep. 16), en Arael, y la primera sonrisa de Rei en Yashima (ep. 6), en el sacrificio de Rei II.
+- **Layout:** las portadas y las frases grandes ya no se quedan fijas al hacer scroll; las listas de las columnas fijas pasan a dos columnas en escritorio; notas plegables; espaciados más ajustados. La página es un 15 % más corta.
+- **Detalles de movimiento:** los títulos de sección entran con un barrido y llevan una línea de acento del color del bando.
+
+## 9. Sugerencias no aplicadas
 
 - **Kaji y Misato** merecen una sección propia si quieres más peso emocional; ahora aparecen de forma secundaria.

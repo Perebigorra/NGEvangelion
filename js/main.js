@@ -34,7 +34,7 @@
   // ---------------------------------------------------------------------
   // 3. Revelado al entrar en pantalla
   // ---------------------------------------------------------------------
-  const revealEls = $$(".reveal, .reveal-l, .reveal-r, .stagger, .tl__item, [data-count]");
+  const revealEls = $$(".reveal, .reveal-l, .reveal-r, .stagger, .tl__item, .split__aside, [data-count]");
   if (reduced || !("IntersectionObserver" in window)) {
     revealEls.forEach((el) => el.classList.add("is-in"));
   } else {
@@ -97,7 +97,8 @@
       // Frases: encender palabras según el progreso
       const words = el._words || (el._words = $$(".w", el));
       if (words.length) {
-        const n = Math.round(clamp(p * 1.35) * words.length);
+        const k = mode === "pin" ? clamp(p * 1.35) : clamp((p - 0.15) * 2.6);
+        const n = Math.round(k * words.length);
         words.forEach((w, i) => w.classList.toggle("on", i < n));
       }
       // Tercer Impacto: mostrar el fotograma que toca
