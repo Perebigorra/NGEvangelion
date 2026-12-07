@@ -103,7 +103,6 @@ Cambios aplicados al pasar las 61 diapositivas a la web. Sirve como lista de tar
 - Corregidas imprecisiones: alcance del Segundo Impacto, episodio de la muerte de Kaji (21), Kaworu y el Eva-02, orden del Tercer Impacto, la vuelta de la Lanza, las siluetas en la playa.
 - Aclaradas frases ambiguas (Ritsuko, «no es casualidad», GEHIRN, la llamada a Shinji).
 - Eliminados duplicados: sección «Tres fracturas», textos repetidos en las fichas de los Evas, pestaña «Children», la confesión de Gendo y el regreso a la vida repetidos en las preguntas abiertas, y la triple explicación de Rei III.
-- Eliminado «Cómo verla».
 
 ## 10. Sugerencias no aplicadas
 
