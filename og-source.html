@@ -1,0 +1,25 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1200px;height:630px;background:#0a0a0b;overflow:hidden}
+.f{position:absolute;inset:0}
+svg{position:absolute;left:680px;top:-220px;width:1100px;height:1100px}
+.hex{fill:none;stroke:#ff5947;stroke-width:1.6}
+.c{position:absolute;left:72px;top:64px;right:72px;bottom:56px;display:flex;flex-direction:column}
+.e{font:400 20px "DejaVu Sans Mono",monospace;letter-spacing:.04em;color:#f3f0e8;border-left:4px solid #625084;padding-left:12px;text-transform:uppercase}
+.s{margin-top:auto;font:700 64px "Liberation Serif",serif;color:#f3f0e8;letter-spacing:.02em;line-height:1}
+.d{font:400 200px/0.92 "Anton",sans-serif;color:#f3f0e8;letter-spacing:.005em;text-transform:uppercase}
+.r{height:5px;background:#625084;margin:26px 0 22px;width:100%}
+.b{display:flex;justify-content:space-between;align-items:center}
+.t{font:400 38px "Anton",sans-serif;color:#f3f0e8;text-transform:uppercase;letter-spacing:.01em}
+.l{display:flex;gap:10px}.l i{width:22px;height:22px;display:block}
+</style></head><body>
+<svg viewBox="-700 -700 1400 1400" id="h"></svg>
+<div class="c">
+ <div class="e">NERV / Archivo cronológico</div>
+ <div class="s">NEON GENESIS</div>
+ <div class="d">Evangelion</div>
+ <div class="r"></div>
+ <div class="b"><div class="t">Cronología del origen al final</div><div class="l"><i style="background:#ff5947"></i><i style="background:#b7a4ff"></i><i style="background:#d0fa68"></i></div></div>
+</div>
+<script>
+const h=document.getElementById('h');[[110,.7],[210,.5],[330,.38],[460,.28],[600,.2],[760,.12]].forEach(([r,o])=>{const p=[...Array(6)].map((_,i)=>{const a=i*Math.PI/3;return (r*Math.cos(a)).toFixed(1)+','+(r*Math.sin(a)).toFixed(1)}).join(' ');h.insertAdjacentHTML('beforeend',`<polygon class="hex" style="opacity:${o}" points="${p}"/>`)});
+</script></body></html>

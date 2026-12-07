@@ -231,7 +231,7 @@
     if (!keys.length) return;
     const esc = (k) => k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     const re = new RegExp("(?<![\\p{L}\\p{N}])(" + keys.map(esc).join("|") + ")(?![\\p{L}\\p{N}])", "iu");
-    const skip = "h1,h2,h3,h4,.kicker,figcaption,.glossary,table,nav,.tabs,.hero,.statement,.opener,dfn,a,button,.legend,.cast,.tl__mark,.eps__n,.src,.toc,.tip,.note__label";
+    const skip = "summary,.rel,.bodysoul thead,h1,h2,h3,h4,.kicker,figcaption,.glossary,table,nav,.tabs,.hero,.statement,.opener,dfn,a,button,.legend,.cast,.tl__mark,.eps__n,.src,.toc,.tip,.note__label";
     const scopeSel = ".sec,.tl__item,.hseq,.impact,.moons,.beach,.closing";
     const used = new Map();
     const walker = document.createTreeWalker($("main"), NodeFilter.SHOW_TEXT, {
@@ -332,5 +332,57 @@
     let t = false;
     window.addEventListener("scroll", () => { if (!t) { t = true; requestAnimationFrame(() => { t = false; check(); }); } }, { passive: true });
     check();
+  })();
+
+  // ---------------------------------------------------------------------
+  // 10. Árbol de relaciones: resaltar vínculos de un personaje
+  // ---------------------------------------------------------------------
+  (function relations() {
+    const svg = $(".rel__svg");
+    if (!svg) return;
+    const edges = $$(".ge", svg).filter((e) => e.dataset.n);
+    const nodes = $$(".gn", svg);
+    const labels = $(".rel__labels", svg);
+    const NS = "http://www.w3.org/2000/svg";
+    let pinned = null;
+    function clear() {
+      svg.classList.remove("is-focus");
+      edges.forEach((e) => e.classList.remove("is-on"));
+      nodes.forEach((n) => n.classList.remove("is-on", "is-near"));
+      labels.innerHTML = "";
+    }
+    function focus(node) {
+      clear();
+      const id = node.dataset.id;
+      svg.classList.add("is-focus");
+      node.classList.add("is-on");
+      edges.forEach((e) => {
+        const ns = e.dataset.n.split(" ");
+        if (!ns.includes(id)) return;
+        // en la línea de los padres, solo cuentan Gendo/Yui con Shinji
+        e.classList.add("is-on");
+        ns.forEach((n) => { if (n !== id) { const o = svg.querySelector(`.gn[data-id="${n}"]`); if (o) o.classList.add("is-near"); } });
+        const g = document.createElementNS(NS, "g"); g.setAttribute("class", "gl");
+        const t = document.createElementNS(NS, "text");
+        t.setAttribute("x", e.dataset.lx); t.setAttribute("y", +e.dataset.ly + 4); t.textContent = e.dataset.label;
+        g.appendChild(t); labels.appendChild(g);
+        const b = t.getBBox();
+        const r = document.createElementNS(NS, "rect");
+        r.setAttribute("x", b.x - 6); r.setAttribute("y", b.y - 3); r.setAttribute("width", b.width + 12); r.setAttribute("height", b.height + 6);
+        g.insertBefore(r, t);
+      });
+    }
+    nodes.forEach((n) => {
+      n.addEventListener("mouseenter", () => { if (!pinned) focus(n); });
+      n.addEventListener("mouseleave", () => { if (!pinned) clear(); });
+      n.addEventListener("focus", () => focus(n));
+      n.addEventListener("blur", () => { if (!pinned) clear(); });
+      n.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (pinned === n) { pinned = null; clear(); } else { pinned = n; focus(n); }
+      });
+      n.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); n.click(); } });
+    });
+    document.addEventListener("click", (e) => { if (pinned && !e.target.closest(".rel__svg")) { pinned = null; clear(); } });
   })();
 })();

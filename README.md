@@ -11,6 +11,7 @@ index.html      Contenido (4 capítulos + anexos)
 css/styles.css  Estilos (tokens de color y tipografía del archivo de Figma)
 js/main.js      Progreso de lectura, navegación activa, menú móvil y buscador del glosario
 REVISION.md     Correcciones y cambios respecto a las diapositivas
+og-image.png    Imagen de vista previa al compartir el enlace (1200 × 630)
 ```
 
 HTML, CSS y JavaScript sin frameworks ni dependencias. Las fuentes (Oswald, Inter, Space Mono, Bodoni Moda) se cargan desde Google Fonts.

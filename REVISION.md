@@ -81,6 +81,17 @@ Cambios aplicados al pasar las 61 diapositivas a la web. Sirve como lista de tar
 - **Imagen 02:** el pie pasa a «Misato y Shinji ante Lilith en Terminal Dogma».
 - **Compactación:** menos espacio entre secciones y recorridos de scroll más cortos (un 10–15 % menos de página).
 
-## 7. Sugerencias no aplicadas
+## 7. Cuarta revisión (dudas del lector)
+
+- **Cuerpo y alma:** recuadro en el capítulo II con dónde está cada parte de Adán (embrión en la mano de Gendo / alma en Kaworu) y de Lilith (cuerpo en Terminal Dogma / alma en Rei).
+- **Dummy Plug:** se explica que se fabrica a partir de los clones de Rei, y por qué destruirlos deja a NERV sin pilotos automáticos.
+- **Asuka (ep. 24):** se añade cómo huye y acaba ingresada, el paso que faltaba entre Arael y la película.
+- **Preguntas abiertas:** nueva sección desplegable al final del Desenlace (el resto de la humanidad, por qué vuelve Asuka, por qué el Eva-01 devora a Gendo, qué pasa con SEELE y por qué vuelve la Lanza).
+- **Glosario:** significado de SEELE, NERV y GEHIRN en alemán, de MAGI (los Reyes Magos), de Evangelion y de Neon Genesis.
+- **Contexto:** nueva pestaña en los anexos con cómo se hizo la serie y en qué orden verla.
+- **Vista previa al compartir:** etiquetas Open Graph e imagen `og-image.png` (1200 × 630).
+- **Personajes:** sin subtítulo, con un cuarto grupo (compañeros de clase: Toji, Kensuke e Hikari) y un árbol de relaciones interactivo.
+
+## 8. Sugerencias no aplicadas
 
 - **Kaji y Misato** merecen una sección propia si quieres más peso emocional; ahora aparecen de forma secundaria.

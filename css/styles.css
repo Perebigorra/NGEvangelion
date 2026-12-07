@@ -602,3 +602,74 @@ table.angels td:nth-child(5) { min-width: 260px; color: var(--text-2); }
 .shot--inline { margin-bottom: 28px; }
 .shot--pano { margin-bottom: 36px; }
 @media (max-width: 760px) { .moon { min-height: 0; padding-top: 72px; } .moon__orb { position: relative; top: 0; left: 0; transform: none; margin: 0 auto 32px; width: 160px; } }
+
+/* ==========================================================================
+   PERSONAJES: 4 grupos (el cuarto, neutro)
+   ========================================================================== */
+.cast__cols { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.cast__group { border-top-color: var(--accent, var(--text-3)); }
+.cast dt { color: var(--accent, var(--text)); }
+@media (max-width: 1100px) { .cast__cols { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px clamp(24px, 3vw, 48px); } }
+@media (max-width: 640px) { .cast__cols { grid-template-columns: 1fr; } }
+
+/* ==========================================================================
+   ÁRBOL DE RELACIONES
+   ========================================================================== */
+.rel { margin: 64px 0 0; }
+.rel__head { margin-bottom: 20px; }
+.rel__head p { color: var(--text-3); margin-top: 8px; }
+.rel__scroll { overflow-x: auto; background: var(--surface); padding: 12px; }
+.rel__svg { display: block; width: 100%; min-width: 860px; height: auto; color: var(--text-3); }
+.ge { fill: none; stroke: #55515a; stroke-width: 1.6; transition: opacity .25s, stroke .25s; }
+.ge--fam { stroke: var(--text-2); stroke-width: 2.2; }
+.ge--love { stroke: var(--text-2); stroke-dasharray: 9 6; }
+.ge--soul { stroke: var(--text); stroke-width: 2.2; stroke-dasharray: 1 6; stroke-linecap: round; }
+.ge--pilot { stroke: var(--text-3); }
+.ge--rank { stroke: #6e6b76; stroke-dasharray: 4 4; }
+.ge--bond { stroke: #55515a; }
+.gn { cursor: pointer; transition: opacity .25s; }
+.gn rect { fill: var(--bg); stroke: var(--accent, var(--text-3)); stroke-width: 2; transition: fill .2s; }
+.gn text { fill: var(--text); font: 700 15px var(--f-display); text-transform: uppercase; text-anchor: middle; pointer-events: none; }
+.gn--red { --accent: var(--red); } .gn--lav { --accent: var(--lavender); } .gn--lime { --accent: var(--lime); } .gn--neu { --accent: var(--text-3); }
+.gn--eva rect { stroke-dasharray: 5 3; }
+.gn--eva text { font: 400 12px var(--f-mono); fill: var(--text-2); }
+.gn--ent rect { fill: transparent; }
+.gn--ent text { fill: var(--accent); }
+.gn:hover rect, .gn:focus-visible rect, .gn.is-on rect { fill: var(--accent); }
+.gn:hover text, .gn:focus-visible text, .gn.is-on text { fill: var(--bg); }
+.gn:focus-visible { outline: none; }
+.rel__svg.is-focus .ge { opacity: .08; }
+.rel__svg.is-focus .ge.is-on { opacity: 1; stroke: var(--text); }
+.rel__svg.is-focus .gn { opacity: .25; }
+.rel__svg.is-focus .gn.is-on, .rel__svg.is-focus .gn.is-near { opacity: 1; }
+.gl rect { fill: var(--text); }
+.gl text { fill: var(--bg); font: 400 11px var(--f-mono); text-anchor: middle; }
+.rel__legend { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 24px; color: var(--text-3); font-size: .75rem; }
+.rel__legend li { display: flex; align-items: center; gap: 8px; }
+.rel__legend svg { width: 40px; height: 10px; overflow: visible; }
+
+/* ==========================================================================
+   CUERPO Y ALMA, PREGUNTAS, CÓMO VERLA
+   ========================================================================== */
+.bodysoul { margin-top: 36px; padding: clamp(20px, 3vw, 32px); background: var(--surface); }
+.bodysoul > p { margin-bottom: 16px; }
+.bodysoul td:first-child { color: var(--accent); font-family: var(--f-display); }
+.bodysoul td strong { color: var(--accent); }
+
+.faq { border-top: 1px solid var(--line); max-width: 900px; }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary { list-style: none; cursor: pointer; padding: 22px 48px 22px 0; position: relative; font: 700 clamp(1.125rem, 2vw, 1.5rem)/1.2 var(--f-display); text-transform: uppercase; color: var(--text); }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%); font: 400 1.75rem var(--f-mono); color: var(--accent, var(--text-3)); transition: transform .3s; }
+.faq details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+.faq summary:hover { color: var(--accent, var(--text)); }
+.faq details p { margin: 0 0 24px; max-width: 70ch; }
+.faq details[open] p { animation: faqIn .35s var(--ease); }
+@keyframes faqIn { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+#preguntas { --accent: var(--red); }
+
+.watch { list-style: none; margin: 0; padding: 0; counter-reset: w; }
+.watch li { counter-increment: w; display: grid; grid-template-columns: 40px 1fr; padding: 14px 0; border-top: 1px solid var(--line); }
+.watch li::before { content: counter(w); grid-row: span 2; font: 700 1.75rem/1 var(--f-display); color: var(--text-3); }
+.watch strong { display: block; font: 700 1.0625rem var(--f-display); text-transform: uppercase; }
+.rel__swipe { display: none; } @media (max-width: 900px) { .rel__swipe { display: inline; } }
